@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html data-page-node-id="fhwMPgbQjwXZY8RGwolkgw" lang="zh-CN">
+<head data-page-node-id="AS98sKDshU9oTBV0lBLxL5">
+<script data-page-node-id="Zo8CY10lGeXGoYiJuHiDdy" src="/page/page_comm/inject.js"></script>
+<meta data-page-node-id="b8leJM8jOArE5Xl4nWv0Gy" charset="utf-8">
+<meta data-page-node-id="EqB6TFEqYFdGG0mOUNDNpq" content="width=device-width,initial-scale=1" name="viewport">
+<title data-page-node-id="VYNtrJgPAHl432taANbMsY" data-pnid-children="Jg9bwjqp5SsRueV9RQOEjl">影视源一键自检工具</title>
+<style data-page-node-id="btd4u2c5VQj1oTuW4IAz61" data-pnid-children="0GlHnTCCO3eOlSXhKMIDuX">
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --fg:#1f2733; --muted:#6b7684; --border:#e2e7ee;
+  --ok:#1e8449; --ok-bg:#e8f8f0; --bad:#c0392b; --bad-bg:#fdecea;
+  --warn:#b9770e; --warn-bg:#fff4e0; --accent:#2f6fed; --accent-d:#2459cc;
+  --shadow:0 2px 10px rgba(20,40,80,.07);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#141821; --card:#1d2330; --fg:#e6ebf2; --muted:#98a4b5; --border:#2c3445;
+    --ok:#4ade80; --ok-bg:#163026; --bad:#f87171; --bad-bg:#331d1d;
+    --warn:#fbbf24; --warn-bg:#332a17; --accent:#5b8cff; --accent-d:#4070e0;
+    --shadow:0 2px 12px rgba(0,0,0,.3);
+  }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.6;font-size:15px}
+.wrap{max-width:920px;margin:0 auto;padding:24px 18px 60px}
+h1{font-size:25px;margin:0 0 4px;letter-spacing:.5px}
+.sub{color:var(--muted);font-size:13px;margin-bottom:22px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:20px;margin-bottom:18px;box-shadow:var(--shadow)}
+label{display:block;font-weight:700;margin-bottom:8px;font-size:14px}
+textarea{width:100%;min-height:170px;resize:vertical;background:var(--bg);color:var(--fg);border:1px solid var(--border);border-radius:10px;padding:12px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px;line-height:1.5}
+textarea:focus{outline:none;border-color:var(--accent)}
+.btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+button{border:none;border-radius:9px;padding:10px 18px;font-size:14px;font-weight:700;cursor:pointer;transition:.15s}
+.btn-main{background:var(--accent);color:#fff}
+.btn-main:hover{background:var(--accent-d)}
+.btn-main:disabled{opacity:.5;cursor:not-allowed}
+.btn-ghost{background:var(--bg);color:var(--fg);border:1px solid var(--border)}
+.btn-ghost:hover{border-color:var(--accent)}
+.hint{font-size:12px;color:var(--muted);margin-top:10px}
+.cards{display:flex;gap:12px;flex-wrap:wrap;margin:4px 0 6px}
+.stat{flex:1;min-width:100px;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:14px;text-align:center;box-shadow:var(--shadow)}
+.stat .n{font-size:26px;font-weight:800}
+.stat .l{font-size:12px;color:var(--muted)}
+.stat.ok .n{color:var(--ok)} .stat.bad .n{color:var(--bad)} .stat.tot .n{color:var(--accent)} .stat.skip .n{color:var(--warn)}
+table{width:100%;border-collapse:collapse;font-size:13px;margin-top:6px}
+th{background:var(--bg);color:var(--muted);text-align:left;padding:9px 10px;font-weight:700;position:sticky;top:0}
+td{padding:8px 10px;border-top:1px solid var(--border);word-break:break-all}
+tr:hover td{background:var(--bg)}
+.pill{display:inline-block;padding:2px 9px;border-radius:20px;font-size:12px;font-weight:700;white-space:nowrap}
+.p-ok{background:var(--ok-bg);color:var(--ok)} .p-bad{background:var(--bad-bg);color:var(--bad)} .p-wait{background:var(--warn-bg);color:var(--warn)}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:middle}
+.d-ok{background:var(--ok)} .d-bad{background:var(--bad)} .d-wait{background:var(--warn)}
+.bar{height:6px;background:var(--bg);border-radius:6px;overflow:hidden;margin:14px 0}
+.bar>i{display:block;height:100%;width:0;background:var(--accent);transition:width .2s}
+.note{background:var(--warn-bg);border-left:4px solid var(--warn);border-radius:8px;padding:12px 16px;font-size:13px;color:var(--fg)}
+.note b{color:var(--warn)}
+.scroll{max-height:520px;overflow:auto;border-radius:10px;border:1px solid var(--border)}
+.hide{display:none}
+.export{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.tag{font-size:11px;color:var(--muted);background:var(--bg);border:1px solid var(--border);border-radius:5px;padding:1px 6px;margin-left:6px}
+</style>
+</head>
+<body data-page-node-id="6TiJiGZ1qu4yybuFfnav7A">
+<div data-page-node-id="NohwHiNfW34tZbEfKJbuVU" class="wrap">
+  <h1 data-page-node-id="GyIOHfU6B8VJ7P1VxTvFjf"><!--pnid:3Cf6zHbBOOBBnhs10xkp6g-->影视源一键自检工具</h1>
+  <div data-page-node-id="3kSHgvtYYilDx7Aef6NRdT" class="sub"><!--pnid:W3hLznafGQ4IVe20JRpatW-->粘贴 FongMi / TVBox 配置（支持 csp/JAR 源、py 源、js 源、本地路径）→ 一键探测 → 导出剔除版配置</div>
+
+  <div data-page-node-id="6c1J8jcuYd6gMR0Jdk2c0V" class="card">
+    <label data-page-node-id="h5S4adu3ppEXssS9AcqXwm" for="inp"><!--pnid:avoKhGCQIjqxMnbc4k56Vu-->粘贴内容 <span data-page-node-id="fy4nuihwTSRMAEyPgejxbg" class="tag"><!--pnid:szQjeiKo7u2xL5uEkquzeT-->配置链接</span> <span data-page-node-id="3NZ3w0yn6ttLZZo0N9o5V1" class="tag"><!--pnid:3YCc77D1NAKOHoqMFo1296-->JSON 配置</span> <span data-page-node-id="FhMWtkF5js2uA7ycYZOyUV" class="tag"><!--pnid:K8zmsXBoGzYtySR3PFQrZM-->sites 片段</span> <span data-page-node-id="CTWihiGeBTVY5bom4sj10W" class="tag"><!--pnid:tHDInShrlEeC0h1KQLnLSR-->链接列表</span></label>
+    <textarea data-page-node-id="1ltyeSKV6Ht9x74T3xfEEp" id="inp" placeholder="支持四种格式：
+1) 配置链接：http://pan.szfx.top/down.php/xxx.json （自动下载内容）
+2) 完整配置 JSON：{"sites":[...]}
+3) sites 数组片段（结尾截断也能识别）：[{...},{...}]
+4) 纯链接列表：每行一个 http(s) 地址
+
+csp_源：有 ext 测后端地址，无 ext 测全局 spider 包；./lib/xxx.py 本地文件标为「跳过」"></textarea>
+    <div data-page-node-id="s3YVvvhs1hS0EJs9agcffh" class="btnrow">
+      <button data-page-node-id="oWu2PTEcXktE7AaJA4s4fD" class="btn-main" id="run"><!--pnid:Zj3CAa9ow5l4o0fQGzZIxo-->一键自检</button>
+      <button data-page-node-id="n8z00RCspUTyj37fdPSvVi" class="btn-ghost" id="demo"><!--pnid:SBzE3pFjICIchG3S4JRzmG-->填入示例</button>
+      <button data-page-node-id="xtB4ETTthsUV0pcxO08IOi" class="btn-ghost" id="clear"><!--pnid:OcXX6MFty6rW3rISxpwzlf-->清空</button>
+    </div>
+    <div data-page-node-id="VEzdcbvrtloAFhM63akuYX" class="hint hide" id="loadStatus" style="color:var(--accent); font-weight:700; margin-top:10px"></div>
+    <div data-page-node-id="gXYROQ1PORCr1QGJ6gGhG3" class="hint"><!--pnid:BkPv1XA4BP4QqucBo8MMHP-->探测会真实发出网络请求，每个地址最多等 8 秒；相同地址自动去重。数量多时需要几十秒。</div>
+  </div>
+
+  <div data-page-node-id="0T03KLFN04H4JBlsbJSjcq" class="card hide" id="progressWrap">
+    <div data-page-node-id="8Rf6wMYrMyAilRTutBWFHf" class="hint" id="progressText"><!--pnid:i7Od4KqjzQKkSTIkmbUndy-->准备中…</div>
+    <div data-page-node-id="4A8npvc3hdGd9i779KQsjR" class="bar"><i data-page-node-id="mLjyuGxaRZGQy9IAMH6F8o" id="barFill"></i></div>
+  </div>
+
+  <div data-page-node-id="aynsYsFtH1vkCSU4T4C3ax" class="hide" id="resultWrap">
+    <div data-page-node-id="QSANcCoqR5ah1tybmdcBlB" class="cards">
+      <div data-page-node-id="dd7oTsGNHouDtXcr2MkrYz" class="stat tot"><div data-page-node-id="rJaVErnIo8SVeZyY76VDSz" class="n" id="sTot"><!--pnid:ae7K2H7aHwXhNXwEw5m39p-->0</div><div data-page-node-id="VTPj1igUiETGvYVImV0ujz" class="l"><!--pnid:ZFQjLxgMwEKY8bvDdzEmfg-->总源数</div></div>
+      <div data-page-node-id="iBZaehBGtKImj8tQfPykem" class="stat ok"><div data-page-node-id="OvHYX8ZqIu6uDtJshH62w6" class="n" id="sOk"><!--pnid:Pk8GpMSeYJRIknhaTWBYaJ-->0</div><div data-page-node-id="PuqHKTY0J8aD9Y6mcf3lYy" class="l"><!--pnid:TEuKez52uW342mo9cDpeaS-->连通</div></div>
+      <div data-page-node-id="6dbSh29kWLW0IzfKa5KiO0" class="stat bad"><div data-page-node-id="zx9ntqLu0ZQKNwDtewmdMZ" class="n" id="sBad"><!--pnid:5hQKc1rHKru4NN21TaAFWa-->0</div><div data-page-node-id="4ajoqjBukMM7x4LHo52yai" class="l"><!--pnid:WSkuhRmV5hvoqM39L09JpO-->连不上</div></div>
+      <div data-page-node-id="uDSrTaTp2votEYohWHBpwD" class="stat skip"><div data-page-node-id="nIFfOawDzKHui27pFskCmv" class="n" id="sSkip"><!--pnid:6NtTFXfzKKszcSCT8p1xak-->0</div><div data-page-node-id="nh8h5yhjugHOyjrgOfY705" class="l"><!--pnid:31IuhHIj0twXNWlkg7nTHG-->跳过(本地/无jar)</div></div>
+    </div>
+    <div data-page-node-id="UkrnaIH16q3Mrij60EJOpk" class="card">
+      <div data-page-node-id="MjuY5zsotbskm90LTd3GPz" class="export">
+        <button data-page-node-id="s8qujKwHO2gy6HcQsgFU7k" class="btn-main" id="dlClean"><!--pnid:1jvhfNksVKhL4xULIRiYcM-->下载剔除版配置 JSON</button>
+        <button data-page-node-id="oSOErNWYBXbZzHJvP0dX4e" class="btn-ghost" id="dlBad"><!--pnid:XmiJug3GlLCpWmgPtTOilG-->下载失效清单</button>
+      </div>
+      <div data-page-node-id="1v17fHicSGT5TMwL0kKGer" class="scroll" style="margin-top:14px">
+        <table data-page-node-id="66Eb7ivMufdzYsiUo6KRmr">
+          <thead data-page-node-id="sQiWNOp9HcSDv4TMkRnaNQ"><tr data-page-node-id="HZHHrdWWelJlEO0pMAO9Zw"><th data-page-node-id="zFnSy70IlL8lVStKb4o1Na" style="width:34px"><!--pnid:ci4TuZSAqr1NtgpIhNKWh4-->#</th><th data-page-node-id="dAUYYBJsd5oaIekh56XSR9"><!--pnid:YiYcwBuv1CTRQb3VZqFQpF-->站点 / 探测地址</th><th data-page-node-id="ZJkZkf26blCC8TNbLJM2PD" style="width:92px"><!--pnid:xcfPe9j9l3FeKlwZ8JVpIO-->状态</th><th data-page-node-id="W9KeQWzaNyXoXChLbYovPm" style="width:70px"><!--pnid:2T1tctgcotPSK9S9rCVhCi-->耗时</th></tr></thead>
+          <tbody data-page-node-id="GypGHuA64AfWA0qi4waNJr" id="tbody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <div data-page-node-id="pI860oOQmneCuSPbq6xNZj" class="card">
+    <div data-page-node-id="gED6vrmPlLI7ts53cStvFq" class="note">
+      <b data-page-node-id="A1WlWyNW1oJJFsPmGwxLV8"><!--pnid:lm8Zh3Cp1SEqhBtExPAB67-->识别规则（必读）：</b><!--pnid:Vp4G5ZnJvbNZHUGCSC8ya6-->① <b data-page-node-id="qTjjun8zVhfZ0NPwDVfIPE"><!--pnid:JFzMSiy6bYXObwcyUtIdbX-->直链</b><!--pnid:WGbVvbZB0lBkWCPmnpaFvk-->（api 是 http）→ 直接测该地址；② <b data-page-node-id="PVHrV9UMmi91PPGDnlrwpQ"><!--pnid:7E3hzzVkcZw4ONuE0cQQ4I-->JAR包</b><!--pnid:Ouy9RomCf3iw4FvqCgwTGu-->（csp_ 自带 jar）→ 测 jar 地址（去 ;md5; 后缀）；③ <b data-page-node-id="BkRNY3YyUAaPW0tQ6VNYgI"><!--pnid:srBt99Cv9ky2YKqclSrbel-->CSP·后端</b><!--pnid:nothqyoFW4kISUN3ZWEAOw-->（csp_ 带 http 的 ext）→ 测 ext 里的后端地址（逗号分隔的挨个测，任一连通即算连通）；④ <b data-page-node-id="6k1LSIGHFeBjcTgkFwgguc"><!--pnid:k6yL34hF5HKd0HYWPnDyCe-->CSP·全局包</b><!--pnid:ovgDbaR72czl8hcieIWZWe-->（csp_ 无 ext）→ 测配置顶层 <b data-page-node-id="Wot2TWoF7tUHXcN5OKyHvu"><!--pnid:jcDagiXetA15ws4ix4JDrI-->全局 spider 包</b><!--pnid:rpFZzxKB5hbEnP09ekCbJ4-->（这批源能否加载全靠它）；⑤ <b data-page-node-id="jApL8kygjdn9VySrToVMQC"><!--pnid:Vh6X2U5uNcPQvHuePW26mg-->本地文件</b><!--pnid:2MEvVVGX1ZlaNIMIcpW0Pw-->（./lib/xx.py）→ 无网络地址，标「跳过」。<br data-page-node-id="tRm33s3RUOepBwDrg4XjcR">
+      <b data-page-node-id="LMyUr9GmrjwIO3JTqubrqH"><!--pnid:T18ODemMGG4wfFTmoWxenO-->能力边界：</b><!--pnid:IwlvlDqzgLfElPUle7lMkZ-->浏览器只能测「网络连通性」——能筛掉超时 / DNS 失败 / 连接拒绝，但<b data-page-node-id="iSVZ4Kpl1PRvQlNOztEBXY"><!--pnid:ugKLRJeeemwWZU7zBHbKWQ-->测不出 404 / 403</b><!--pnid:1ycIw8JTwELfpwpFg91i3L-->。csp 源测的是它依赖的后端/全局包，<b data-page-node-id="5etKq6Nh0YQFmcTchUtJdC"><!--pnid:T1NQVacAz8iJKvHZrKxQHG-->连通 ≠ 一定能出片</b><!--pnid:unrixYbxAfAKsyUlrKQtdG-->（jar 内部接口是否正常测不到）。若本页以 https 打开，其中的 http 地址可能被拦截而误报（建议用 http 或本地文件方式打开）。要精确检测 404/403，把配置发给我，我在沙箱里逐字节验证。
+    </div>
+  </div>
+</div>
+<script data-page-node-id="pRR6tzjEbi1hWfyqwBT2Qt" data-pnid-children="81ILVSBGZJ6b2RUy1nW2DF">
+const $ = id => document.getElementById(id);
+let results = [];
+let topSpider = '';
+
+// 从 jar 字段提取真正的 URL：格式 http://...;md5;xxx
+function jarUrl(jar){
+  if(!jar) return null;
+  const u = String(jar).split(';')[0].trim();
+  return /^https?:\/\//i.test(u) ? u : null;
+}
+
+// 从 ext 中抽取 http(s) 地址（支持逗号分隔的多个 / 对象里的 url 字段）
+function extUrls(ext){
+  let raw = '';
+  if(typeof ext === 'string') raw = ext;
+  else if(ext && typeof ext === 'object'){
+    // 对象：优先取常见的 url 字段
+    for(const k of ['url','api','host','site','hostUrl','请求地址']){
+      if(ext[k] && /^https?:/i.test(String(ext[k]))){ raw = String(ext[k]); break; }
+    }
+    if(!raw) return [];
+  }
+  return raw.split(/[,，]/).map(x=>x.trim()).filter(x=>/^https?:\/\//i.test(x));
+}
+
+// 判断一个源要探测哪个地址、属于哪类
+// csp 源：优先测自己的 ext 后端地址；没有则测全局 spider 包（决定能否加载）
+function probeTarget(s, spider){
+  const api = String(s.api||'').trim();
+  if(/^https?:\/\//i.test(api)) return {urls:[api], kind:'api'};
+  if(/^csp_/i.test(api)){
+    const ju = jarUrl(s.jar);
+    if(ju) return {urls:[ju], kind:'jar'};
+    const eu = extUrls(s.ext);
+    if(eu.length) return {urls:eu, kind:'csp_ext'};
+    if(spider && /^https?:\/\//i.test(spider)) return {urls:[spider], kind:'csp_spider'};
+    return {urls:[], kind:'nojar'};
+  }
+  if(/^\.\//.test(api) || /^\//.test(api)) return {urls:[], kind:'local'};
+  return {urls:[], kind:'other'};
+}
+
+// 括号平衡：从 open 位置找匹配的 close 位置，-1 表示未闭合（截断）
+function findBlockEnd(s, open, oc, cc){
+  let depth=0, inStr=false, esc=false;
+  for(let i=open;i<s.length;i++){
+    const ch=s[i];
+    if(esc){esc=false;continue;}
+    if(ch==='\\'){esc=true;continue;}
+    if(ch==='"'){inStr=!inStr;continue;}
+    if(inStr)continue;
+    if(ch===oc)depth++;
+    else if(ch===cc){depth--; if(depth===0)return i;}
+  }
+  return -1;
+}
+
+// 从文本中提取 sites 数组：支持 "sites":[ 前缀、完整 JSON、纯数组、截断
+function extractSites(text){
+  const t = text.trim();
+  let start = -1;
+  const sm = t.match(/"sites"\s*:/);
+  if(sm) start = t.indexOf('[', sm.index + sm[0].length);
+  else if(t[0]==='[') start = 0;
+  if(start<0) return null;
+  const end = findBlockEnd(t, start, '[', ']');
+  let arrText = end>=0 ? t.slice(start, end+1) : t.slice(start);
+  arrText = arrText.replace(/,\s*$/,''); // 去尾随逗号
+  if(end<0) arrText += ']'; // 截断则补 ]
+  try{
+    const a = JSON.parse(arrText);
+    if(Array.isArray(a)) return a;
+  }catch(e){}
+  return null;
+}
+
+// 兜底：逐个提取顶层 {...} 对象（应对更严重的截断）
+function extractObjects(text){
+  const out=[];
+  for(let i=0;i<text.length;i++){
+    if(text[i]==='{'){
+      const end=findBlockEnd(text,i,'{','}');
+      if(end<0) break;
+      try{ const o=JSON.parse(text.slice(i,end+1)); out.push(o); }catch(e){}
+      i=end;
+    }
+  }
+  return out;
+}
+
+// 容错解析：完整 JSON / "sites":[...] 片段 / 截断片段 / 纯数组 / 链接列表
+function parseInput(text){
+  text = (text||'').trim();
+  if(!text) return [];
+  let sites = null;
+
+  // 1) 完整 JSON
+  try{
+    const o = JSON.parse(text);
+    sites = o.sites || (Array.isArray(o)?o:null);
+    if(o.spider) topSpider = o.spider;
+  }catch(e){}
+
+  // 2) 提取 sites 数组（含 "sites":[ 前缀 / 截断）
+  if(!sites){
+    const sm = text.match(/"spider"\s*:\s*"([^"]*)"/);
+    if(sm) topSpider = sm[1];
+    sites = extractSites(text);
+  }
+
+  // 3) 兜底：逐对象提取
+  if(!sites){
+    const objs = extractObjects(text).filter(o=>o && o.api);
+    if(objs.length) sites = objs;
+  }
+
+  if(sites && Array.isArray(sites)){
+    return sites.filter(s=>s && s.api).map((s,i)=>{
+      const pt = probeTarget(s, topSpider);
+      return {
+        name: s.name || s.key || ('站点'+(i+1)),
+        api: s.api,
+        urls: pt.urls,
+        kind: pt.kind,
+        raw: s
+      };
+    });
+  }
+
+  // 4) 纯链接列表
+  const lines = text.split(/\r?\n/).map(x=>x.trim()).filter(x=>/^https?:\/\//i.test(x));
+  return lines.map((u,i)=>({name:u.replace(/^https?:\/\//,'').slice(0,40),api:u,urls:[u],kind:'api',raw:null}));
+}
+
+function probe(url, ms=8000){
+  return new Promise(resolve=>{
+    const t0 = performance.now();
+    let done = false;
+    const timer = setTimeout(()=>{ if(!done){done=true;resolve({ok:false,ms:Math.round(performance.now()-t0)});} }, ms);
+    try{
+      fetch(url, {mode:'no-cors', cache:'no-store', signal: AbortSignal.timeout ? AbortSignal.timeout(ms) : undefined})
+        .then(()=>{ if(!done){done=true;clearTimeout(timer);resolve({ok:true,ms:Math.round(performance.now()-t0)});} })
+        .catch(()=>{ if(!done){done=true;clearTimeout(timer);resolve({ok:false,ms:Math.round(performance.now()-t0)});} });
+    }catch(err){ if(!done){done=true;clearTimeout(timer);resolve({ok:false,ms:0});} }
+  });
+}
+
+// ===== 配置链接自动下载 =====
+// 浏览器受 CORS 限制，读第三方内容需借代理。依次尝试多个代理，取第一个返回有效 JSON 的。
+const PROXIES = [
+  {name:'直连', build:u=>u},
+  {name:'allorigins', build:u=>'https://api.allorigins.win/raw?url='+encodeURIComponent(u)},
+  {name:'codetabs', build:u=>'https://api.codetabs.com/v1/proxy?quest='+encodeURIComponent(u)},
+  {name:'thingproxy', build:u=>'https://thingproxy.freeboard.io/fetch/'+u},
+  {name:'corsproxy', build:u=>'https://corsproxy.io/?url='+encodeURIComponent(u)},
+  {name:'jina', build:u=>'https://r.jina.ai/'+u}
+];
+
+// 判断一段文本是否是有效的配置内容（JSON 对象或含 sites 数组）
+function looksLikeConfig(text){
+  if(!text || text.length < 20) return false;
+  const t = text.trim();
+  // 去掉可能的 BOM / jina 的 markdown 包装
+  if(t[0]!=='{' && t[0]!=='[' && t.indexOf('"sites"')<0) return false;
+  try{
+    const fm = t.match(/\{[\s\S]*\}|\[[\s\S]*\]/);
+    if(fm) JSON.parse(fm[0]);
+    return true;
+  }catch(e){ return false; }
+}
+
+// 单个代理尝试读取（带超时）
+function tryProxy(url, p){
+  return new Promise(resolve=>{
+    const ctl = new AbortController();
+    const timer = setTimeout(()=>ctl.abort(), 10000);
+    fetch(p.build(url), {signal:ctl.signal, cache:'no-store'})
+      .then(r=>r.text())
+      .then(txt=>{ clearTimeout(timer); resolve(looksLikeConfig(txt) ? {text:txt, via:p.name} : null); })
+      .catch(()=>{ clearTimeout(timer); resolve(null); });
+  });
+}
+
+// 并发竞速 + 总超时保护：多个代理同时试，谁先拿到有效内容就用谁；15 秒兜底必返回
+async function fetchConfigText(url, onProgress){
+  if(onProgress) onProgress('正在通过 '+PROXIES.length+' 个通道读取配置…');
+  const attempts = PROXIES.map(p=>tryProxy(url, p).then(v=>{ if(v) return v; throw new Error('empty'); }));
+  const race = Promise.any(attempts).catch(()=>null);
+  const timeout = new Promise(res=>setTimeout(()=>res(null), 15000)); // 总超时兜底
+  return await Promise.race([race, timeout]);
+}
+
+// 若输入是单个配置链接，自动下载内容回填 textarea；返回 true 表示成功处理
+async function loadFromUrl(){
+  let raw = $('inp').value.trim();
+  // 单个 http(s) URL（整段就是一个链接，无空格/换行）
+  if(!/^https?:\/\/\S+$/i.test(raw)) return false;
+  const url = raw;
+  $('loadStatus').classList.remove('hide');
+  $('loadStatus').textContent = '检测到配置链接，正在下载内容…';
+  const got = await fetchConfigText(url, msg=>{ $('loadStatus').textContent = msg; });
+  if(got && got.text){
+    $('inp').value = got.text; // 回填源码，之后按源码流程解析
+    $('loadStatus').textContent = '✓ 已通过「'+got.via+'」读取配置（'+got.text.length+' 字节），开始检测…';
+    return true;
+  }
+  // 失败：保留 URL，给明确提示
+  $('loadStatus').textContent = '✗ 自动下载失败（跨域限制 / 代理不可用）。';
+  alert('无法自动读取该链接的内容。\n\n浏览器安全策略(CORS)限制 + 公共代理不稳定，导致网页读不到第三方配置内容。\n\n请手动操作：\n1) 在浏览器打开该链接\n2) 全选复制页面内容\n3) 粘贴到输入框，再点「一键自检」\n\n直接粘贴源码的方式一直可用、最可靠。');
+  return false;
+}
+
+const KIND_LABEL = {api:'直链', jar:'JAR包', csp_ext:'CSP·后端', csp_spider:'CSP·全局包', local:'本地文件', nojar:'缺JAR', other:'其他'};
+
+async function run(){
+  // 若输入是单个配置链接，先尝试自动下载内容回填
+  await loadFromUrl();
+  const items = parseInput($('inp').value);
+  if(!items.length){ alert('没解析出有效内容。请粘贴配置链接 / JSON 配置 / sites 数组片段 / 每行一个 http(s) 链接。'); return; }
+  $('run').disabled = true;
+  $('progressWrap').classList.remove('hide');
+  $('resultWrap').classList.add('hide');
+  results = [];
+  const total = items.length;
+  $('tbody').innerHTML = items.map((it,i)=>
+    '<tr id="r'+i+'"><td>'+(i+1)+'</td><td>'+esc(it.name)+' <span class="tag">'+KIND_LABEL[it.kind]+'</span><br><span style="color:var(--muted);font-size:11px">'+esc((it.urls&&it.urls[0])||it.api||'').slice(0,72)+'</span></td><td><span class="pill p-wait"><span class="dot d-wait"></span>检测中</span></td><td>-</td></tr>'
+  ).join('');
+
+  let done = 0;
+  const cache = new Map(); // 相同地址只测一次
+  // 测一个源：它可能有多个候选地址，任一连通即算连通
+  async function probeOne(urls){
+    if(!urls || !urls.length) return {ok:null, ms:0, skip:true};
+    let best = null;
+    let totalMs = 0;
+    for(const u of urls){
+      let pr;
+      if(cache.has(u)) pr = cache.get(u);
+      else { pr = await probe(u); cache.set(u, pr); }
+      totalMs += pr.ms;
+      if(!best || (pr.ok && !best.ok)) best = pr;
+      if(pr.ok) break; // 任一连通即可
+    }
+    return {ok:best.ok, ms:best.ok?best.ms:totalMs, skip:false, url:urls[0]};
+  }
+  async function one(it,i){
+    const r = await probeOne(it.urls);
+    results[i] = {...it, ...r};
+    done++;
+    $('barFill').style.width = (done/total*100)+'%';
+    $('progressText').textContent = '检测中 '+done+' / '+total;
+    const row = $('r'+i);
+    if(row){
+      const cell = row.children[2];
+      cell.innerHTML = r.skip
+        ? '<span class="pill p-wait"><span class="dot d-wait"></span>跳过</span>'
+        : (r.ok
+          ? '<span class="pill p-ok"><span class="dot d-ok"></span>连通</span>'
+          : '<span class="pill p-bad"><span class="dot d-bad"></span>连不上</span>');
+      row.children[3].textContent = r.skip ? '—' : r.ms+'ms';
+    }
+  }
+  let pos = 0;
+  const workers = Array.from({length:Math.min(8,total)}, async ()=>{
+    while(pos < total){ const cur = pos++; await one(items[cur], cur); }
+  });
+  await Promise.all(workers);
+
+  const ok = results.filter(r=>r.ok===true).length;
+  const bad = results.filter(r=>r.ok===false).length;
+  const skip = results.filter(r=>r.skip).length;
+  $('sTot').textContent = total; $('sOk').textContent = ok; $('sBad').textContent = bad; $('sSkip').textContent = skip;
+  $('progressWrap').classList.add('hide');
+  $('resultWrap').classList.remove('hide');
+  $('run').disabled = false;
+}
+
+function esc(s){ return String(s).replace(/[&<>"]/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+function download(name, content){
+  const b = new Blob([content],{type:'application/json;charset=utf-8'});
+  const a = document.createElement('a'); a.href=URL.createObjectURL(b); a.download=name; a.click();
+  setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+}
+
+$('run').onclick = run;
+$('clear').onclick = ()=>{ $('inp').value=''; $('resultWrap').classList.add('hide'); $('progressWrap').classList.add('hide'); $('loadStatus').classList.add('hide'); results=[]; };
+$('demo').onclick = ()=>{
+  $('inp').value = JSON.stringify({spider:"https://zofeel.us.ci/jar/007.jar",name:"示例",sites:[
+    {name:"秒看电影[直链]",api:"https://acc.szfx.top/file/6b7e1f2a5eb2961e51d653aeb3b4cefc?name=py05.py",type:3},
+    {name:"哔哩合集[自带jar]",api:"csp_Bili",type:3,jar:"http://43.160.254.239:5678/jar/bbb5214a2ba3724821c5f8d2db5071dc;md5;bbb5214a2ba3724821c5f8d2db5071dc"},
+    {name:"农民蓝光[csp后端]",api:"csp_Wwys",type:3,ext:"https://vip.wwgz.cn:5200"},
+    {name:"豆瓣[csp全局包]",api:"csp_Douban",type:3},
+    {name:"本地星芽短剧",api:"./lib/星芽短剧.py",type:3},
+    {name:"失效示例",api:"https://this-domain-does-not-exist-xyz123.invalid/x.py",type:3}
+  ]},null,2);
+};
+$('dlClean').onclick = ()=>{
+  // 剔除「连不上」的；保留连通和跳过的（跳过=本地文件或全局jar，无法判断，不误删）
+  const removed = results.filter(r=>r.ok===false).length;
+  const good = results.filter(r=>r.ok!==false && r.raw);
+  const out = {spider:topSpider, name:"自检通过源(已剔除"+removed+"个)", sites:good.map(r=>r.raw)};
+  download('自检通过配置.json', JSON.stringify(out,null,2));
+};
+$('dlBad').onclick = ()=>{
+  const bad = results.filter(r=>r.ok===false);
+  const skip = results.filter(r=>r.skip);
+  const lines = ['# 连不上的源（共 '+bad.length+' 个）','',
+    ...bad.map(r=>'- '+r.name+' | '+((r.urls&&r.urls[0])||r.url||r.api)+' ['+KIND_LABEL[r.kind]+']'),
+    '','# 跳过未检测（共 '+skip.length+' 个，本地文件 / 依赖全局JAR）','',
+    ...skip.map(r=>'- '+r.name+' | '+r.api+' ['+KIND_LABEL[r.kind]+']')];
+  const b = new Blob([lines.join('\n')],{type:'text/plain;charset=utf-8'});
+  const a = document.createElement('a'); a.href=URL.createObjectURL(b); a.download='失效清单.txt'; a.click();
+  setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+};
+</script>
+</body>
+</html>
