@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html data-page-node-id="gl94vkwFBEETaH3U8uNaKK" lang="zh-CN">
+<head data-page-node-id="dYMasHnC8SJes5rRJDhvrP">
+<script data-page-node-id="8HELFdy7toxDP4tW43z723" src="/page/page_comm/inject.js"></script>
+<meta data-page-node-id="Zno0ADshtBDVyDE23EOCD6" charset="UTF-8">
+<meta data-page-node-id="zWGGvk6u3ohu9llKcNhmit" content="width=device-width,initial-scale=1" name="viewport">
+<title data-page-node-id="HJw8BPouoVnTFcJSTgy6qW" data-pnid-children="jhUVaG38vrN06Ss2oM878w">影视源一键生成 · 最近5个月</title>
+<style data-page-node-id="RxWWTeosHfJM0dVx5x9JeC" data-pnid-children="G9mG5M4vhB7o6VRXgyun6d">
+:root{
+  --bg:#0f1115; --card:#181b22; --card2:#20242d; --line:#2c313c;
+  --fg:#e8eaf0; --muted:#8b93a3; --accent:#4f8cff; --ok:#2ecc71; --bad:#ff5c5c;
+  --chip:#262b35;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;font-size:14px;line-height:1.5}
+.wrap{max-width:960px;margin:0 auto;padding:18px 14px 60px}
+h1{font-size:20px;margin:0 0 4px}
+.sub{color:var(--muted);font-size:12px;margin-bottom:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:14px}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.stat{flex:1;min-width:110px;background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.stat .num{font-size:24px;font-weight:700;color:var(--accent)}
+.stat .lab{font-size:11px;color:var(--muted);margin-top:2px}
+.bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
+button{border:0;border-radius:9px;padding:9px 14px;font-size:13px;cursor:pointer;font-weight:600;transition:.15s}
+button:active{transform:translateY(1px)}
+.btn-main{background:var(--accent);color:#fff}
+.btn-main:hover{filter:brightness(1.1)}
+.btn-ghost{background:var(--chip);color:var(--fg);border:1px solid var(--line)}
+.btn-ghost:hover{background:#303642}
+select,input[type=text]{background:var(--card2);color:var(--fg);border:1px solid var(--line);border-radius:9px;padding:9px 11px;font-size:13px;outline:none}
+input[type=text]{flex:1;min-width:140px}
+select:focus,input:focus{border-color:var(--accent)}
+.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.tbl th{text-align:left;color:var(--muted);font-size:11px;font-weight:600;padding:8px 6px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--card)}
+.tbl td{padding:8px 6px;border-bottom:1px solid var(--line)}
+.tbl tr:hover td{background:var(--card2)}
+.tbl input[type=checkbox]{width:16px;height:16px;accent-color:var(--accent);cursor:pointer}
+.k{font-family:monospace;color:var(--accent);font-size:12px}
+.nm{font-weight:600}
+.date{color:var(--muted);font-size:12px}
+.api{color:var(--muted);font-size:11px;max-width:230px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:inline-block;vertical-align:middle}
+.tag{font-size:10px;background:var(--chip);color:var(--muted);border-radius:5px;padding:1px 6px;margin-left:6px}
+.tag.ok{color:var(--ok)}
+.hint{color:var(--muted);font-size:12px;margin-top:10px}
+textarea{width:100%;height:230px;background:#0b0d11;color:#c8d3e6;border:1px solid var(--line);border-radius:10px;padding:12px;font-family:monospace;font-size:12px;line-height:1.5;resize:vertical}
+.hide{display:none}
+.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:var(--ok);color:#04120a;padding:10px 20px;border-radius:10px;font-weight:700;opacity:0;transition:.3s;pointer-events:none;z-index:9}
+.toast.show{opacity:1}
+.note{background:var(--card2);border-left:3px solid var(--accent);border-radius:6px;padding:10px 12px;color:var(--muted);font-size:12px;margin-top:10px}
+.mrow{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.mchip{background:var(--chip);border:1px solid var(--line);border-radius:20px;padding:5px 12px;font-size:12px;cursor:pointer;color:var(--muted)}
+.mchip.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+</style>
+</head>
+<body data-page-node-id="0YaKziROqmqbLm2C1UXHxC">
+<div data-page-node-id="0PzHps2ebzsxg8lStGV8Jq" class="wrap">
+  <h1 data-page-node-id="HOe9rxfQ7GJ3HiEtp419JV"><!--pnid:UVpowrRcDEabf19hES7lXc-->影视源一键生成器</h1>
+  <div data-page-node-id="HCuXGcKBZLmxD3WBKpU6AI" class="sub"><!--pnid:t6pQe13LIE7FoORB1V5ZNn-->数据源：松子云盘 pan.szfx.top 搜索 .py ｜ 范围：最近 5 个月（2026-08 ~ 2026-12）｜ 已逐个下载解压验证为合规 FongMi 爬虫，直链全部连通</div>
+
+  <div data-page-node-id="6wjbOAarO6hzIqAc1XqYRB" class="stats">
+    <div data-page-node-id="tF2hkRGlvkWvm3HJaUbdZr" class="stat"><div data-page-node-id="6PE40a4AKDXEk6FWAuEtCO" class="num" id="sTotal"><!--pnid:twZAJv29uqwuWlEwgj2UGc-->0</div><div data-page-node-id="HdPCX1VVDm2SEjuqdAb60e" class="lab"><!--pnid:giCOYbV64m343ZiWE5A7Vc-->可选源总数</div></div>
+    <div data-page-node-id="9ZhVIobworW36s4qa4P9Zp" class="stat"><div data-page-node-id="gtjseeoTLy9Ikj4dXDSPPR" class="num" id="sSel" style="color:var(--ok)"><!--pnid:pTUNl32qGVgHP0tpLepTpp-->0</div><div data-page-node-id="99FxzZgr02uiEt7xJGfQk5" class="lab"><!--pnid:nw2XxjjaIiI1LGgbE1D5nq-->已勾选</div></div>
+    <div data-page-node-id="OwyHEnc2K6Nv4nsyWxRmnk" class="stat"><div data-page-node-id="XAs554NBUvhutJDZi3xKHt" class="num" id="sMonth" style="color:#ffb84d"><!--pnid:y3ODj9mLloDaDNOP8UIODY-->0</div><div data-page-node-id="pMZOb3u2ibCK55v3EGqeMF" class="lab"><!--pnid:L3P29Glmr3gsgxanbUyCML-->覆盖月份</div></div>
+    <div data-page-node-id="OixgKnUcEbjeAUtMKZXxl9" class="stat"><div data-page-node-id="XIpMs9rm5SzUEjQfmzk7EZ" class="num" id="sSize" style="color:#c084fc"><!--pnid:uAbrrDVvE1CKt8mLLTXSCB-->0</div><div data-page-node-id="OURNS6S8CjHNBnZkfmwTxe" class="lab"><!--pnid:VE53KU3UBHkIxErN4qv65F-->源码总大小</div></div>
+  </div>
+
+  <div data-page-node-id="fnE9RtmLdwbjCQpJ4veqbS" class="card">
+    <div data-page-node-id="vJSLE0SvOTvAeYV5F8U0bE" class="bar">
+      <button data-page-node-id="XyHR5EBcbqSn5RZD6NOYcg" class="btn-main" id="gen"><!--pnid:Or5imDnffofBCEFOJoJt52-->⚡ 一键生成配置</button>
+      <button data-page-node-id="15KApqlwfZMO4rxyjE8BQl" class="btn-ghost" id="all"><!--pnid:7l9nBC8pfgGJnpxcpT0l9J-->全选</button>
+      <button data-page-node-id="3BjFxjF11Hd6xvVQRIJeOV" class="btn-ghost" id="none"><!--pnid:NrxtcEI5kSLUbHt8KKFEkG-->全不选</button>
+      <input data-page-node-id="bv0qBrTr2NxaWrrCli1QOO" id="q" placeholder="搜索源名称…" type="text">
+    </div>
+    <div data-page-node-id="9Gy1pKvhRh9hWSVB2CWFvu" class="mrow" id="months"></div>
+    <div data-page-node-id="OfBANSd9lHf9VkYppUZAJh" style="max-height:440px; overflow:auto; border:1px solid var(--line); border-radius:10px">
+      <table data-page-node-id="jyTO57I6yigpTCl0eyo1Fg" class="tbl">
+        <thead data-page-node-id="pEkVrBGY89SefMqnhgsmrs"><tr data-page-node-id="wdq0UoPWES3tYFSrzXNIqB"><th data-page-node-id="qCXXYAvbAJMvQaUlYWS3YD" style="width:40px"></th><th data-page-node-id="bDPJBlM5JJMXajPSeXO40y" style="width:56px"><!--pnid:HatXCks0g9Na9UgHi5NXvX-->编号</th><th data-page-node-id="1wgS1b1HdIvFxYCmdjwFAP"><!--pnid:mxseiHQ6U2nreBzj9Kg85n-->名称</th><th data-page-node-id="ObPMbOMGxVq6lXe9VNmHEC" style="width:96px"><!--pnid:vWaShhlPDDlrQGsfjbdWtT-->日期</th><th data-page-node-id="VHg23lvU1x29pKHBroAnSW" style="width:80px"><!--pnid:J8UPRvgIWa4UlZfOleWhPH-->大小</th><th data-page-node-id="NvqgvVLFylKJWGE2Z7DnYC"><!--pnid:p7pJ4eWeidQ3wbVJdc3l46-->直链</th></tr></thead>
+        <tbody data-page-node-id="TF9G9hqmKw8YLnaoMIb3fE" id="tbody"></tbody>
+      </table>
+    </div>
+    <div data-page-node-id="OTOBYXCja5lohwTswKjyJ7" class="hint"><!--pnid:qDq4fipbfCgypknNUR5YXH-->勾选你想保留的源，点「一键生成」。生成的配置 key 会重新连续编号（py01、py02…），与直链文件名保持一致。</div>
+  </div>
+
+  <div data-page-node-id="ohLAs8qRrqsYwjLAnhcBTD" class="card" id="outWrap">
+    <div data-page-node-id="mgzaG2KSNPGJelHBGsVZ4d" class="bar" style="margin-bottom:8px"><b data-page-node-id="Q3PWaGGfNKmxUAogBrn7ln"><!--pnid:0vYfvJMJnAzLflbwuDZDeB-->生成的配置 JSON</b><span data-page-node-id="8Lw5ZbnIP3tSoKfzNUSHPi" class="tag ok" id="outStat"></span></div>
+    <div data-page-node-id="3KmIZJbtUT2AMnPORN9j8m" class="bar" style="margin-bottom:10px">
+      <button data-page-node-id="FiaNb4PFYVD3yY5JHort0w" class="btn-ghost" id="copy"><!--pnid:ZGzV0ySBWq35F3Vzt84vtZ-->📋 复制JSON</button>
+      <button data-page-node-id="E02zzxWKd5z6Du775TfUZ2" class="btn-ghost" id="dl"><!--pnid:5PRBe8xFRnQT7jHFNGDK4C-->💾 下载配置</button>
+    </div>
+    <textarea data-page-node-id="oH6xT1pN0a1eqafLeuY5W7" id="out" readonly></textarea>
+    <div data-page-node-id="SNSNJkdodsHm5NHAMmCxjs" class="note"><!--pnid:tnxkE1ZxCpaM3iDWbmwYaM-->把上面内容全选复制，粘贴到 FongMi/影视仓的「点播」配置地址栏即可导入。也可点「下载配置」保存为 json 文件。源 api 用的是未压缩直链（acc.szfx.top/file/源码MD5），FongMi 可直接加载。</div>
+  </div>
+</div>
+<div data-page-node-id="k4imowgnx1epG62k787uNA" class="toast" id="toast"><!--pnid:FYB3NEoXDy52yUIXegSIkx-->已复制</div>
+
+<script data-page-node-id="aF7H0kLakGpU5ehtnCa3KB" data-pnid-children="Diqd0UG2pM9iCWcrib0uTv">
+const DATA = [{"k":"py01","n":"4k免扫聚合","t":"2026-12-19","api":"https://acc.szfx.top/file/593e8666c57f9970d40b870a98a24daa?name=py01.py","sz":"548.63 KB","b":528413},{"k":"py02","n":"网盘","t":"2026-12-19","api":"https://acc.szfx.top/file/2010bfc5a5f49e55cbff7e055551ea52?name=py02.py","sz":"71.6 KB","b":70019},{"k":"py03","n":"剧踪影院","t":"2026-12-19","api":"https://acc.szfx.top/file/ddae4b694300be17cf1faa0d916faa7e?name=py03.py","sz":"30.77 KB","b":28807},{"k":"py04","n":"蝶卡影视","t":"2026-12-19","api":"https://acc.szfx.top/file/5bd91a1e2df3f7a273a1c7d98ed224b0?name=py04.py","sz":"22.7 KB","b":22021},{"k":"py05","n":"秒看电影","t":"2026-12-19","api":"https://acc.szfx.top/file/6b7e1f2a5eb2961e51d653aeb3b4cefc?name=py05.py","sz":"12.16 KB","b":11841},{"k":"py06","n":"4K腾讯","t":"2026-12-19","api":"https://acc.szfx.top/file/f6faf1bbbc4d1022ce21c4ce71ab6811?name=py06.py","sz":"17.74 KB","b":17897},{"k":"py07","n":"影探4K-终极融合版","t":"2026-12-02","api":"https://acc.szfx.top/file/d8702d6f647bdecfa62291396665e5b7?name=py07.py","sz":"68.95 KB","b":60775},{"k":"py08","n":"酷客影院","t":"2026-12-01","api":"https://acc.szfx.top/file/ff2c751d33252235192e2d5d827cf841?name=py08.py","sz":"24.82 KB","b":24100},{"k":"py09","n":"111","t":"2026-11-27","api":"https://acc.szfx.top/file/d96450cc1fb48780264809bc117eb340?name=py09.py","sz":"477.16 KB","b":476262},{"k":"py10","n":"山楂","t":"2026-11-21","api":"https://acc.szfx.top/file/65015051baf62f5eeac906599a2edf7e?name=py10.py","sz":"24.04 KB","b":23813},{"k":"py11","n":"山楂修复","t":"2026-11-20","api":"https://acc.szfx.top/file/841b157d9689e6a57c4cea356728b190?name=py11.py","sz":"22.81 KB","b":22793},{"k":"py12","n":"咕噜咕噜4K修复版","t":"2026-11-14","api":"https://acc.szfx.top/file/77c2e554610d78e4929ef05d78cb7165?name=py12.py","sz":"43.21 KB","b":41214},{"k":"py13","n":"新枫叶4K","t":"2026-11-09","api":"https://acc.szfx.top/file/7625eca86b39c1b3688cbaf60f0d559a?name=py13.py","sz":"30.7 KB","b":30344},{"k":"py14","n":"[4K]影探（备注版）","t":"2026-11-08","api":"https://acc.szfx.top/file/46b5af29beb9509e56ce1a8221a93e3f?name=py14.py","sz":"23.43 KB","b":22750},{"k":"py15","n":"红果-合并集数版(1)","t":"2026-11-06","api":"https://acc.szfx.top/file/b39585ccc7a94ae490d1a69fc4ab0ec2?name=py15.py","sz":"375.21 KB","b":360885},{"k":"py16","n":"影探聚合 (1)","t":"2026-11-03","api":"https://acc.szfx.top/file/6e58f30e8b00f25e0afeadbcefcdbec8?name=py16.py","sz":"525.11 KB","b":505351},{"k":"py17","n":"短剧大全","t":"2026-11-02","api":"https://acc.szfx.top/file/e2ed9fee32861b96cb82fcbf105c6c52?name=py17.py","sz":"10.96 KB","b":10548},{"k":"py18","n":"贝乐虎","t":"2026-11-02","api":"https://acc.szfx.top/file/d71883e28261bd5bb74742ff21bcc30d?name=py18.py","sz":"15.99 KB","b":15544},{"k":"py19","n":"Spider","t":"2026-11-02","api":"https://acc.szfx.top/file/de6ca09b9370a23412db2ba826d72c85?name=py19.py","sz":"9.33 KB","b":8965},{"k":"py20","n":"guazi","t":"2026-11-02","api":"https://acc.szfx.top/file/2deeaca4a3d1c82bda149548c04e7db6?name=py20.py","sz":"20.74 KB","b":20161},{"k":"py21","n":"jxf","t":"2026-11-02","api":"https://acc.szfx.top/file/e92ff61e6a09014ebc48b727568bf302?name=py21.py","sz":"19.61 KB","b":19326},{"k":"py22","n":"华数","t":"2026-11-02","api":"https://acc.szfx.top/file/442595981352d6ab19cf2f039078a39e?name=py22.py","sz":"26.99 KB","b":26614},{"k":"py23","n":"hongguo","t":"2026-11-02","api":"https://acc.szfx.top/file/b762c9c6dac402e393c322729d6768fe?name=py23.py","sz":"223.34 KB","b":224967},{"k":"py24","n":"橘汁视频4K","t":"2026-11-02","api":"https://acc.szfx.top/file/04c5c8447cd5595362e2200526af221b?name=py24.py","sz":"32.47 KB","b":32052},{"k":"py25","n":"[4K]云播(1)","t":"2026-11-02","api":"https://acc.szfx.top/file/4389ce05fb7f465f7b5e2ffcb7f08d2d?name=py25.py","sz":"19.36 KB","b":19048},{"k":"py26","n":"剧果 (1)","t":"2026-10-24","api":"https://acc.szfx.top/file/0432ec975200d33c1468b3856d69c8bf?name=py26.py","sz":"12.76 KB","b":12175},{"k":"py27","n":"zhibo","t":"2026-10-13","api":"https://acc.szfx.top/file/8820e7e3326a5eb6076b8d0bd94c1c4d?name=py27.py","sz":"217.89 KB","b":218150},{"k":"py28","n":"zhibo","t":"2026-10-12","api":"https://acc.szfx.top/file/065e5f08c2e624ee2dac880f29685c37?name=py28.py","sz":"92.46 KB","b":90679},{"k":"py29","n":"zhibo","t":"2026-10-12","api":"https://acc.szfx.top/file/e720dc45357e199d8f9d5a737b80f925?name=py29.py","sz":"802.38 KB","b":781028},{"k":"py30","n":"影探4K","t":"2026-10-12","api":"https://acc.szfx.top/file/351c96d93ba579832829004bb19b36b5?name=py30.py","sz":"9.06 KB","b":8968},{"k":"py31","n":"zhibo","t":"2026-10-12","api":"https://acc.szfx.top/file/a874ad3e8787e52f4a5d87d3f0955801?name=py31.py","sz":"17.35 KB","b":17478},{"k":"py32","n":"zhibo","t":"2026-10-08","api":"https://acc.szfx.top/file/e77d5daa26b319845d130089c833fa1c?name=py32.py","sz":"17.22 KB","b":17308},{"k":"py33","n":"zhibo","t":"2026-10-08","api":"https://acc.szfx.top/file/5fd409fd0c36c3266814af80c330de4f?name=py33.py","sz":"742.07 KB","b":746822},{"k":"py34","n":"zhibo","t":"2026-10-03","api":"https://acc.szfx.top/file/81b96061e6308cecd7ce47d23f4380f8?name=py34.py","sz":"16.15 KB","b":15397},{"k":"py35","n":"zhibo","t":"2026-10-03","api":"https://acc.szfx.top/file/d6fe711fb39a6bfe1a21dc2da5297760?name=py35.py","sz":"34.21 KB","b":29997},{"k":"py36","n":"zhibo","t":"2026-10-03","api":"https://acc.szfx.top/file/12cb6d9dafbf1303bf9408edc1b108e6?name=py36.py","sz":"54.05 KB","b":46184},{"k":"py37","n":"nf","t":"2026-09-18","api":"https://acc.szfx.top/file/515703d8936e064e03ec7045eb5ca609?name=py37.py","sz":"16.69 KB","b":16164},{"k":"py38","n":"哔哩影视","t":"2026-09-18","api":"https://acc.szfx.top/file/9ecd08ef727e29ec5ba9c49a4ee89cb4?name=py38.py","sz":"47.84 KB","b":48511},{"k":"py39","n":"自动加载","t":"2026-08-04","api":"https://acc.szfx.top/file/8d31cead4a2c6445b63ce0710527b8ed?name=py39.py","sz":"239.14 KB","b":236081},{"k":"py40","n":"l98","t":"2026-08-01","api":"https://acc.szfx.top/file/7505e582a9fabf75aeb1b780270e1527?name=py40.py","sz":"17.6 KB","b":17592}];
+
+const $ = id => document.getElementById(id);
+let selected = new Set(DATA.map(d=>d.k));
+let activeMonth = 'ALL';
+let query = '';
+
+function months(){
+  const set = new Set(DATA.map(d=>d.t.slice(0,7)));
+  return ['ALL', ...Array.from(set).sort().reverse()];
+}
+function renderMonths(){
+  const ms = months();
+  $('months').innerHTML = ms.map(m=>{
+    const label = m==='ALL' ? '全部' : m;
+    return '<span class="mchip'+(activeMonth===m?' on':'')+'" data-m="'+m+'">'+label+'</span>';
+  }).join('');
+  $('months').querySelectorAll('.mchip').forEach(el=>el.onclick=()=>{
+    activeMonth = el.dataset.m; renderMonths(); renderTable();
+  });
+}
+function visible(){
+  return DATA.filter(d=>{
+    if(activeMonth!=='ALL' && d.t.slice(0,7)!==activeMonth) return false;
+    if(query && d.n.toLowerCase().indexOf(query.toLowerCase())<0) return false;
+    return true;
+  });
+}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+function renderTable(){
+  const rows = visible();
+  $('tbody').innerHTML = rows.map(d=>{
+    const chk = selected.has(d.k)?'checked':'';
+    return '<tr>'
+      +'<td><input type="checkbox" '+chk+' data-k="'+d.k+'"></td>'
+      +'<td><span class="k">'+d.k+'</span></td>'
+      +'<td><span class="nm">'+esc(d.n)+'</span><span class="tag ok">已验证</span></td>'
+      +'<td><span class="date">'+d.t+'</span></td>'
+      +'<td><span class="date">'+d.sz+'</span></td>'
+      +'<td><span class="api" title="'+esc(d.api)+'">'+esc(d.api)+'</span></td>'
+      +'</tr>';
+  }).join('');
+  $('tbody').querySelectorAll('input[type=checkbox]').forEach(cb=>{
+    cb.onchange = ()=>{
+      if(cb.checked) selected.add(cb.dataset.k); else selected.delete(cb.dataset.k);
+      updateStats();
+    };
+  });
+}
+function updateStats(){
+  $('sTotal').textContent = DATA.length;
+  $('sSel').textContent = selected.size;
+  const ms = new Set(DATA.filter(d=>selected.has(d.k)).map(d=>d.t.slice(0,7)));
+  $('sMonth').textContent = ms.size;
+  const bytes = DATA.filter(d=>selected.has(d.k)).reduce((a,d)=>a+(d.b||0),0);
+  $('sSize').textContent = (bytes/1024/1024).toFixed(1)+'M';
+}
+function buildConfig(){
+  const chosen = DATA.filter(d=>selected.has(d.k));
+  const sites = chosen.map((d,i)=>{
+    const n = 'py'+String(i+1).padStart(2,'0');
+    return {
+      key:n,
+      name:d.n,
+      type:3,
+      api:'https://acc.szfx.top/file/'+d.api.split('/file/')[1].split('?')[0]+'?name='+n+'.py',
+      searchable:1,
+      changeable:1
+    };
+  });
+  return {spider:'', name:'影视源合集-最近5个月', sites};
+}
+function gen(){
+  const cfg = buildConfig();
+  $('out').value = JSON.stringify(cfg,null,2);
+  $('outStat').textContent = cfg.sites.length+' 个源';
+}
+function toast(msg){
+  const t=$('toast'); t.textContent=msg; t.classList.add('show');
+  setTimeout(()=>t.classList.remove('show'),1500);
+}
+async function copy(){
+  if(!$('out').value) gen();
+  try{ await navigator.clipboard.writeText($('out').value); toast('已复制 JSON'); }
+  catch(e){ $('out').select(); document.execCommand('copy'); toast('已复制 JSON'); }
+}
+function dl(){
+  if(!$('out').value) gen();
+  const txt = $('out').value;
+  const fname = '影视源合集_最近5个月_'+selected.size+'源.json';
+  // 用 data URI 下载，避免 file:// 下 blob:null 导致 ERR_FILE_NOT_FOUND
+  try{
+    const a = document.createElement('a');
+    a.href = 'data:application/json;charset=utf-8,' + encodeURIComponent(txt);
+    a.download = fname;
+    a.style.display = 'none';
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    toast('已开始下载');
+  }catch(e){
+    // 兜底：新窗口显示纯文本，让用户长按保存/复制
+    try{
+      const w = window.open('','_blank');
+      if(w){ w.document.write('<title>'+fname+'</title><pre style="white-space:pre-wrap;font-size:13px">'+txt.replace(/</g,'&lt;')+'</pre>'); }
+      else throw new Error('no window');
+    }catch(e2){
+      $('out').select();
+      toast('请长按下方JSON复制');
+    }
+  }
+}
+$('gen').onclick = ()=>{ gen(); $('outWrap').scrollIntoView({behavior:'smooth',block:'start'}); };
+$('all').onclick = ()=>{ DATA.forEach(d=>selected.add(d.k)); renderTable(); updateStats(); };
+$('none').onclick = ()=>{ selected.clear(); renderTable(); updateStats(); };
+$('copy').onclick = copy;
+$('dl').onclick = dl;
+$('q').oninput = e=>{ query=e.target.value.trim(); renderTable(); };
+renderMonths();
+renderTable();
+updateStats();
+gen();
+</script>
+</body>
+</html>
