@@ -248,30 +248,6 @@
 "jar": "https://xiuxiu-pro-new.meitudata.com/posters/dd67600ce22f3791f5147870f097396f.jpg;md5;260ed9feb9da3e76147be7ee9e017005"
 },
 {
-"key": "Douban",
-"name": "🐮【免费分享】🐮",
-"type": 3,
-"api": "csp_NewDouBanGuard",
-"indexs": 1,
-"searchable": 0,
-"quickSearch": 0,
-"filterable": 0,
-"ext": "https://cdn.waimaimingtang.com/file/images/bwc/20260414181247-ae51abfbfe.txt",
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/d972360452f7c9599f9d5a2f4fa6471f;md5;d972360452f7c9599f9d5a2f4fa6471f"
-},
-{
-"key": "Doubanaaaa",
-"name": "🐮【更新日期:20261221】🐮",
-"type": 3,
-"api": "csp_NewDouBanGuard",
-"indexs": 1,
-"searchable": 0,
-"quickSearch": 0,
-"filterable": 0,
-"ext": "https://cdn.waimaimingtang.com/file/images/bwc/20260414181247-ae51abfbfe.txt",
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/d972360452f7c9599f9d5a2f4fa6471f;md5;d972360452f7c9599f9d5a2f4fa6471f"
-},
-{
 "key": "Wexconfig",
 "name": "🐮配置┃中心🐮",
 "type": 3,
@@ -283,17 +259,6 @@
 "type": "list"
 },
 "quickSearch": 1,
-"filterable": 1,
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/d972360452f7c9599f9d5a2f4fa6471f;md5;d972360452f7c9599f9d5a2f4fa6471f"
-},
-{
-"key": "AiNewGuanYing",
-"name": "💓‍观影┃4K💓‍ 「牛二(防屏蔽」",
-"type": 3,
-"api": "csp_AiNewGuanYingGuard",
-"searchable": 1,
-"quickSearch": 1,
-"changeable": 0,
 "filterable": 1,
 "jar": "http://api.mmvideo.dpdns.org:5678/jar/d972360452f7c9599f9d5a2f4fa6471f;md5;d972360452f7c9599f9d5a2f4fa6471f"
 },
@@ -335,17 +300,6 @@
 "name": "💥韩剧┃秒播💥 「牛二(防屏蔽」",
 "type": 3,
 "api": "csp_WexAiHanXiaoQuanGuard",
-"searchable": 1,
-"quickSearch": 1,
-"changeable": 0,
-"filterable": 1,
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/d972360452f7c9599f9d5a2f4fa6471f;md5;d972360452f7c9599f9d5a2f4fa6471f"
-},
-{
-"key": "WexAiGuLu",
-"name": "💥咕噜┃秒播💥 「牛二(防屏蔽」",
-"type": 3,
-"api": "csp_WexAiGuLuGuard",
 "searchable": 1,
 "quickSearch": 1,
 "changeable": 0,
