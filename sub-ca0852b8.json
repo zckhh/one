@@ -23,7 +23,7 @@
 {
 "name": "虎牙一起看",
 "type": 0,
-"url": "https://sub.ottiptv.cc/huyayqk.m3u",
+"url": "./lib/huyayqk.m3u.m3u8",
 "playerType": 2,
 "timeout": 10,
 "ua": "okHttp/Mod-1.5.0.0"
@@ -31,7 +31,7 @@
 {
 "name": "斗鱼一起看",
 "type": 0,
-"url": "https://sub.ottiptv.cc/douyuyqk.m3u",
+"url": "./lib/douyuyqk.m3u.m3u8",
 "playerType": 2,
 "timeout": 10,
 "ua": "okHttp/Mod-1.5.0.0"
@@ -39,7 +39,7 @@
 {
 "name": "YY轮播",
 "type": 0,
-"url": "https://sub.ottiptv.cc/yylunbo.m3u",
+"url": "./lib/yylunbo.m3u.m3u8",
 "playerType": 2,
 "timeout": 10,
 "ua": "okHttp/Mod-1.5.0.0"
@@ -47,7 +47,7 @@
 {
 "name": "Supprise",
 "type": 0,
-"url": "http://gh-proxy.org/https://raw.githubusercontent.com/Free-TV/IPTV/refs/heads/master/playlist.m3u8",
+"url": "./lib/playlist.m3u8",
 "playerType": 2
 }
 ],
@@ -62,7 +62,7 @@
 "searchable": 0,
 "quickSearch": 0,
 "changeable": 0,
-"jar": "https://xiuxiu-pro-new.meitudata.com/posters/dd67600ce22f3791f5147870f097396f.jpg;md5;260ed9feb9da3e76147be7ee9e017005"
+"jar": "./lib/dd67600ce22f3791f5147870f097396f.jar;md5;260ed9feb9da3e76147be7ee9e017005"
 },
 {
 "key": "api.wujinapi.com",
@@ -101,15 +101,6 @@
 "filterable": 1
 },
 {
-"key": "lovedan.net",
-"name": "艾旦影视",
-"type": 1,
-"api": "https://lovedan.net/api.php/provide/vod",
-"searchable": 1,
-"quickSearch": 1,
-"filterable": 1
-},
-{
 "key": "粤迷",
 "name": "🦊粤迷┃港剧",
 "type": 3,
@@ -118,7 +109,7 @@
 "searchable": 1,
 "quickSearch": 1,
 "changeable": 1,
-"jar": "https://xiuxiu-pro-new.meitudata.com/posters/dd67600ce22f3791f5147870f097396f.jpg;md5;260ed9feb9da3e76147be7ee9e017005"
+"jar": "./lib/dd67600ce22f3791f5147870f097396f.jar;md5;260ed9feb9da3e76147be7ee9e017005"
 },
 {
 "key": "剧迷",
@@ -129,7 +120,7 @@
 "searchable": 1,
 "quickSearch": 1,
 "changeable": 1,
-"jar": "https://xiuxiu-pro-new.meitudata.com/posters/dd67600ce22f3791f5147870f097396f.jpg;md5;260ed9feb9da3e76147be7ee9e017005"
+"jar": "./lib/dd67600ce22f3791f5147870f097396f.jar;md5;260ed9feb9da3e76147be7ee9e017005"
 },
 {
 "key": "热播",
@@ -141,7 +132,7 @@
 "quickSearch": 1,
 "changeable": 1,
 "ext": "uqGL1bNENExT7/hGxpSE5qU=",
-"jar": "https://xiuxiu-pro-new.meitudata.com/posters/dd67600ce22f3791f5147870f097396f.jpg;md5;260ed9feb9da3e76147be7ee9e017005"
+"jar": "./lib/dd67600ce22f3791f5147870f097396f.jar;md5;260ed9feb9da3e76147be7ee9e017005"
 },
 {
 "key": "荐片",
@@ -152,7 +143,7 @@
 "searchable": 1,
 "quickSearch": 1,
 "changeable": 1,
-"jar": "https://xiuxiu-pro-new.meitudata.com/posters/dd67600ce22f3791f5147870f097396f.jpg;md5;260ed9feb9da3e76147be7ee9e017005"
+"jar": "./lib/dd67600ce22f3791f5147870f097396f.jar;md5;260ed9feb9da3e76147be7ee9e017005"
 },
 {
 "key": "AiDj",
@@ -168,7 +159,7 @@
 "quickSearch": 1,
 "searchable": 1,
 "changeable": 0,
-"jar": "https://xiuxiu-pro-new.meitudata.com/posters/dd67600ce22f3791f5147870f097396f.jpg;md5;260ed9feb9da3e76147be7ee9e017005"
+"jar": "./lib/dd67600ce22f3791f5147870f097396f.jar;md5;260ed9feb9da3e76147be7ee9e017005"
 },
 {
 "key": "新6V",
@@ -180,7 +171,7 @@
 "quickSearch": 1,
 "changeable": 0,
 "ext": "https://www.xb6v.com/",
-"jar": "https://xiuxiu-pro-new.meitudata.com/posters/dd67600ce22f3791f5147870f097396f.jpg;md5;260ed9feb9da3e76147be7ee9e017005"
+"jar": "./lib/dd67600ce22f3791f5147870f097396f.jar;md5;260ed9feb9da3e76147be7ee9e017005"
 },
 {
 "key": "MTV",
@@ -195,9 +186,9 @@
 "quickSearch": 0,
 "changeable": 0,
 "ext": {
-"json": "https://nos.netease.com/ysf/5af5fbe12a88b7c45aa1c21e6551826c.txt"
+"json": "./lib/5af5fbe12a88b7c45aa1c21e6551826c.txt"
 },
-"jar": "https://xiuxiu-pro-new.meitudata.com/posters/dd67600ce22f3791f5147870f097396f.jpg;md5;260ed9feb9da3e76147be7ee9e017005"
+"jar": "./lib/dd67600ce22f3791f5147870f097396f.jar;md5;260ed9feb9da3e76147be7ee9e017005"
 },
 {
 "key": "Aid",
@@ -211,7 +202,7 @@
 "type": "rect",
 "ratio": 3.8
 },
-"jar": "https://xiuxiu-pro-new.meitudata.com/posters/dd67600ce22f3791f5147870f097396f.jpg;md5;260ed9feb9da3e76147be7ee9e017005"
+"jar": "./lib/dd67600ce22f3791f5147870f097396f.jar;md5;260ed9feb9da3e76147be7ee9e017005"
 },
 {
 "key": "Bili",
@@ -226,9 +217,9 @@
 "quickSearch": 0,
 "changeable": 0,
 "ext": {
-"json": "https://nos.netease.com/ysf/0075389dca9afadd4614e9713765ff17.txt"
+"json": "./lib/0075389dca9afadd4614e9713765ff17.txt"
 },
-"jar": "https://xiuxiu-pro-new.meitudata.com/posters/dd67600ce22f3791f5147870f097396f.jpg;md5;260ed9feb9da3e76147be7ee9e017005"
+"jar": "./lib/dd67600ce22f3791f5147870f097396f.jar;md5;260ed9feb9da3e76147be7ee9e017005"
 },
 {
 "key": "Biliych",
@@ -243,9 +234,9 @@
 "quickSearch": 0,
 "changeable": 0,
 "ext": {
-"json": "https://nos.netease.com/ysf/6496356286589c68f52c2f99c0c674c7.txt"
+"json": "./lib/6496356286589c68f52c2f99c0c674c7.txt"
 },
-"jar": "https://xiuxiu-pro-new.meitudata.com/posters/dd67600ce22f3791f5147870f097396f.jpg;md5;260ed9feb9da3e76147be7ee9e017005"
+"jar": "./lib/dd67600ce22f3791f5147870f097396f.jar;md5;260ed9feb9da3e76147be7ee9e017005"
 },
 {
 "key": "Douban",
@@ -256,8 +247,8 @@
 "searchable": 0,
 "quickSearch": 0,
 "filterable": 0,
-"ext": "https://cdn.waimaimingtang.com/file/images/bwc/20260414181247-ae51abfbfe.txt",
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/d972360452f7c9599f9d5a2f4fa6471f;md5;d972360452f7c9599f9d5a2f4fa6471f"
+"ext": "./lib/20260414181247-ae51abfbfe.txt",
+"jar": "./lib/d972360452f7c9599f9d5a2f4fa6471f.jar;md5;d972360452f7c9599f9d5a2f4fa6471f"
 },
 {
 "key": "Doubanaaaa",
@@ -268,8 +259,8 @@
 "searchable": 0,
 "quickSearch": 0,
 "filterable": 0,
-"ext": "https://cdn.waimaimingtang.com/file/images/bwc/20260414181247-ae51abfbfe.txt",
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/d972360452f7c9599f9d5a2f4fa6471f;md5;d972360452f7c9599f9d5a2f4fa6471f"
+"ext": "./lib/20260414181247-ae51abfbfe.txt",
+"jar": "./lib/d972360452f7c9599f9d5a2f4fa6471f.jar;md5;d972360452f7c9599f9d5a2f4fa6471f"
 },
 {
 "key": "Wexconfig",
@@ -284,7 +275,7 @@
 },
 "quickSearch": 1,
 "filterable": 1,
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/d972360452f7c9599f9d5a2f4fa6471f;md5;d972360452f7c9599f9d5a2f4fa6471f"
+"jar": "./lib/d972360452f7c9599f9d5a2f4fa6471f.jar;md5;d972360452f7c9599f9d5a2f4fa6471f"
 },
 {
 "key": "AiNewGuanYing",
@@ -295,7 +286,7 @@
 "quickSearch": 1,
 "changeable": 0,
 "filterable": 1,
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/d972360452f7c9599f9d5a2f4fa6471f;md5;d972360452f7c9599f9d5a2f4fa6471f"
+"jar": "./lib/d972360452f7c9599f9d5a2f4fa6471f.jar;md5;d972360452f7c9599f9d5a2f4fa6471f"
 },
 {
 "key": "AiNewDuoDuo",
@@ -306,7 +297,7 @@
 "quickSearch": 1,
 "changeable": 0,
 "filterable": 1,
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/d972360452f7c9599f9d5a2f4fa6471f;md5;d972360452f7c9599f9d5a2f4fa6471f"
+"jar": "./lib/d972360452f7c9599f9d5a2f4fa6471f.jar;md5;d972360452f7c9599f9d5a2f4fa6471f"
 },
 {
 "key": "AiNewJuTou",
@@ -317,7 +308,7 @@
 "quickSearch": 1,
 "changeable": 0,
 "filterable": 1,
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/d972360452f7c9599f9d5a2f4fa6471f;md5;d972360452f7c9599f9d5a2f4fa6471f"
+"jar": "./lib/d972360452f7c9599f9d5a2f4fa6471f.jar;md5;d972360452f7c9599f9d5a2f4fa6471f"
 },
 {
 "key": "AiNewYiDong4K",
@@ -328,7 +319,7 @@
 "quickSearch": 1,
 "changeable": 0,
 "filterable": 1,
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/d972360452f7c9599f9d5a2f4fa6471f;md5;d972360452f7c9599f9d5a2f4fa6471f"
+"jar": "./lib/d972360452f7c9599f9d5a2f4fa6471f.jar;md5;d972360452f7c9599f9d5a2f4fa6471f"
 },
 {
 "key": "WexHanXiaoQuan",
@@ -339,7 +330,7 @@
 "quickSearch": 1,
 "changeable": 0,
 "filterable": 1,
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/d972360452f7c9599f9d5a2f4fa6471f;md5;d972360452f7c9599f9d5a2f4fa6471f"
+"jar": "./lib/d972360452f7c9599f9d5a2f4fa6471f.jar;md5;d972360452f7c9599f9d5a2f4fa6471f"
 },
 {
 "key": "WexAiGuLu",
@@ -350,7 +341,7 @@
 "quickSearch": 1,
 "changeable": 0,
 "filterable": 1,
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/d972360452f7c9599f9d5a2f4fa6471f;md5;d972360452f7c9599f9d5a2f4fa6471f"
+"jar": "./lib/d972360452f7c9599f9d5a2f4fa6471f.jar;md5;d972360452f7c9599f9d5a2f4fa6471f"
 },
 {
 "key": "WexAiDuBoKu",
@@ -361,7 +352,7 @@
 "quickSearch": 1,
 "changeable": 0,
 "filterable": 1,
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/d972360452f7c9599f9d5a2f4fa6471f;md5;d972360452f7c9599f9d5a2f4fa6471f"
+"jar": "./lib/d972360452f7c9599f9d5a2f4fa6471f.jar;md5;d972360452f7c9599f9d5a2f4fa6471f"
 },
 {
 "key": "賤賤",
@@ -372,7 +363,7 @@
 "quickSearch": 1,
 "changeable": 0,
 "filterable": 1,
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/d972360452f7c9599f9d5a2f4fa6471f;md5;d972360452f7c9599f9d5a2f4fa6471f"
+"jar": "./lib/d972360452f7c9599f9d5a2f4fa6471f.jar;md5;d972360452f7c9599f9d5a2f4fa6471f"
 },
 {
 "key": "WexAiPingGuo",
@@ -383,7 +374,7 @@
 "quickSearch": 1,
 "changeable": 0,
 "filterable": 1,
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/d972360452f7c9599f9d5a2f4fa6471f;md5;d972360452f7c9599f9d5a2f4fa6471f"
+"jar": "./lib/d972360452f7c9599f9d5a2f4fa6471f.jar;md5;d972360452f7c9599f9d5a2f4fa6471f"
 },
 {
 "key": "WexAiJuZhi",
@@ -394,7 +385,7 @@
 "quickSearch": 1,
 "changeable": 0,
 "filterable": 1,
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/d972360452f7c9599f9d5a2f4fa6471f;md5;d972360452f7c9599f9d5a2f4fa6471f"
+"jar": "./lib/d972360452f7c9599f9d5a2f4fa6471f.jar;md5;d972360452f7c9599f9d5a2f4fa6471f"
 },
 {
 "key": "下饭",
@@ -405,7 +396,7 @@
 "quickSearch": 1,
 "changeable": 0,
 "filterable": 1,
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/d972360452f7c9599f9d5a2f4fa6471f;md5;d972360452f7c9599f9d5a2f4fa6471f"
+"jar": "./lib/d972360452f7c9599f9d5a2f4fa6471f.jar;md5;d972360452f7c9599f9d5a2f4fa6471f"
 },
 {
 "key": "AppV7 | 大师兄",
@@ -421,7 +412,7 @@
 "timeout": 120,
 "quickSearch": 1,
 "filterable": 1,
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/d972360452f7c9599f9d5a2f4fa6471f;md5;d972360452f7c9599f9d5a2f4fa6471f"
+"jar": "./lib/d972360452f7c9599f9d5a2f4fa6471f.jar;md5;d972360452f7c9599f9d5a2f4fa6471f"
 },
 {
 "key": "AppV7 | 粉猪追剧",
@@ -437,7 +428,7 @@
 "timeout": 120,
 "quickSearch": 1,
 "filterable": 1,
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/d972360452f7c9599f9d5a2f4fa6471f;md5;d972360452f7c9599f9d5a2f4fa6471f"
+"jar": "./lib/d972360452f7c9599f9d5a2f4fa6471f.jar;md5;d972360452f7c9599f9d5a2f4fa6471f"
 },
 {
 "key": "AppV7 | 追剧达人",
@@ -453,7 +444,7 @@
 "timeout": 120,
 "quickSearch": 1,
 "filterable": 1,
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/d972360452f7c9599f9d5a2f4fa6471f;md5;d972360452f7c9599f9d5a2f4fa6471f"
+"jar": "./lib/d972360452f7c9599f9d5a2f4fa6471f.jar;md5;d972360452f7c9599f9d5a2f4fa6471f"
 },
 {
 "key": "AppV7 | 小柚子",
@@ -469,7 +460,7 @@
 "timeout": 120,
 "quickSearch": 1,
 "filterable": 1,
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/d972360452f7c9599f9d5a2f4fa6471f;md5;d972360452f7c9599f9d5a2f4fa6471f"
+"jar": "./lib/d972360452f7c9599f9d5a2f4fa6471f.jar;md5;d972360452f7c9599f9d5a2f4fa6471f"
 },
 {
 "key": "AppV7 | 蒙太奇",
@@ -485,7 +476,7 @@
 "timeout": 120,
 "quickSearch": 1,
 "filterable": 1,
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/d972360452f7c9599f9d5a2f4fa6471f;md5;d972360452f7c9599f9d5a2f4fa6471f"
+"jar": "./lib/d972360452f7c9599f9d5a2f4fa6471f.jar;md5;d972360452f7c9599f9d5a2f4fa6471f"
 },
 {
 "key": "AppV7 | 小黄人",
@@ -501,7 +492,7 @@
 "timeout": 120,
 "quickSearch": 1,
 "filterable": 1,
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/d972360452f7c9599f9d5a2f4fa6471f;md5;d972360452f7c9599f9d5a2f4fa6471f"
+"jar": "./lib/d972360452f7c9599f9d5a2f4fa6471f.jar;md5;d972360452f7c9599f9d5a2f4fa6471f"
 },
 {
 "key": "WexAiReBo",
@@ -512,7 +503,7 @@
 "quickSearch": 1,
 "changeable": 0,
 "filterable": 1,
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/d972360452f7c9599f9d5a2f4fa6471f;md5;d972360452f7c9599f9d5a2f4fa6471f"
+"jar": "./lib/d972360452f7c9599f9d5a2f4fa6471f.jar;md5;d972360452f7c9599f9d5a2f4fa6471f"
 },
 {
 "key": "WexAiBoBo",
@@ -523,7 +514,7 @@
 "quickSearch": 1,
 "changeable": 0,
 "filterable": 1,
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/d972360452f7c9599f9d5a2f4fa6471f;md5;d972360452f7c9599f9d5a2f4fa6471f"
+"jar": "./lib/d972360452f7c9599f9d5a2f4fa6471f.jar;md5;d972360452f7c9599f9d5a2f4fa6471f"
 },
 {
 "key": "WexAiIkanBot",
@@ -534,7 +525,7 @@
 "quickSearch": 1,
 "changeable": 0,
 "filterable": 1,
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/d972360452f7c9599f9d5a2f4fa6471f;md5;d972360452f7c9599f9d5a2f4fa6471f"
+"jar": "./lib/d972360452f7c9599f9d5a2f4fa6471f.jar;md5;d972360452f7c9599f9d5a2f4fa6471f"
 },
 {
 "key": "ManJuAiHongGuo",
@@ -546,7 +537,7 @@
 "changeable": 0,
 "quickSearch": 1,
 "filterable": 1,
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/d972360452f7c9599f9d5a2f4fa6471f;md5;d972360452f7c9599f9d5a2f4fa6471f"
+"jar": "./lib/d972360452f7c9599f9d5a2f4fa6471f.jar;md5;d972360452f7c9599f9d5a2f4fa6471f"
 },
 {
 "key": "ManJuAiHuoLong",
@@ -558,7 +549,7 @@
 "changeable": 0,
 "quickSearch": 1,
 "filterable": 1,
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/d972360452f7c9599f9d5a2f4fa6471f;md5;d972360452f7c9599f9d5a2f4fa6471f"
+"jar": "./lib/d972360452f7c9599f9d5a2f4fa6471f.jar;md5;d972360452f7c9599f9d5a2f4fa6471f"
 },
 {
 "key": "ManJuAiQiMao",
@@ -570,7 +561,7 @@
 "changeable": 0,
 "quickSearch": 1,
 "filterable": 1,
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/d972360452f7c9599f9d5a2f4fa6471f;md5;d972360452f7c9599f9d5a2f4fa6471f"
+"jar": "./lib/d972360452f7c9599f9d5a2f4fa6471f.jar;md5;d972360452f7c9599f9d5a2f4fa6471f"
 },
 {
 "key": "ManJuAiXiFan",
@@ -582,7 +573,7 @@
 "changeable": 0,
 "quickSearch": 1,
 "filterable": 1,
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/d972360452f7c9599f9d5a2f4fa6471f;md5;d972360452f7c9599f9d5a2f4fa6471f"
+"jar": "./lib/d972360452f7c9599f9d5a2f4fa6471f.jar;md5;d972360452f7c9599f9d5a2f4fa6471f"
 },
 {
 "key": "ManJuAiHeMa",
@@ -594,7 +585,7 @@
 "changeable": 0,
 "quickSearch": 1,
 "filterable": 1,
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/d972360452f7c9599f9d5a2f4fa6471f;md5;d972360452f7c9599f9d5a2f4fa6471f"
+"jar": "./lib/d972360452f7c9599f9d5a2f4fa6471f.jar;md5;d972360452f7c9599f9d5a2f4fa6471f"
 },
 {
 "key": "DuanJuAiHaoKan",
@@ -606,7 +597,7 @@
 "changeable": 0,
 "quickSearch": 1,
 "filterable": 1,
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/d972360452f7c9599f9d5a2f4fa6471f;md5;d972360452f7c9599f9d5a2f4fa6471f"
+"jar": "./lib/d972360452f7c9599f9d5a2f4fa6471f.jar;md5;d972360452f7c9599f9d5a2f4fa6471f"
 },
 {
 "key": "DuanJuAiQiMiao",
@@ -618,7 +609,7 @@
 "changeable": 0,
 "quickSearch": 1,
 "filterable": 1,
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/d972360452f7c9599f9d5a2f4fa6471f;md5;d972360452f7c9599f9d5a2f4fa6471f"
+"jar": "./lib/d972360452f7c9599f9d5a2f4fa6471f.jar;md5;d972360452f7c9599f9d5a2f4fa6471f"
 },
 {
 "key": "DuanJuAiXingYa",
@@ -630,7 +621,7 @@
 "changeable": 0,
 "quickSearch": 1,
 "filterable": 1,
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/d972360452f7c9599f9d5a2f4fa6471f;md5;d972360452f7c9599f9d5a2f4fa6471f"
+"jar": "./lib/d972360452f7c9599f9d5a2f4fa6471f.jar;md5;d972360452f7c9599f9d5a2f4fa6471f"
 },
 {
 "key": "DuanJuAiWeiGuan",
@@ -642,7 +633,7 @@
 "changeable": 0,
 "quickSearch": 1,
 "filterable": 1,
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/d972360452f7c9599f9d5a2f4fa6471f;md5;d972360452f7c9599f9d5a2f4fa6471f"
+"jar": "./lib/d972360452f7c9599f9d5a2f4fa6471f.jar;md5;d972360452f7c9599f9d5a2f4fa6471f"
 },
 {
 "key": "AnimeAiGongHeGuo",
@@ -653,7 +644,7 @@
 "changeable": 0,
 "quickSearch": 1,
 "filterable": 1,
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/d972360452f7c9599f9d5a2f4fa6471f;md5;d972360452f7c9599f9d5a2f4fa6471f"
+"jar": "./lib/d972360452f7c9599f9d5a2f4fa6471f.jar;md5;d972360452f7c9599f9d5a2f4fa6471f"
 },
 {
 "key": "AnimeXiFan",
@@ -664,7 +655,7 @@
 "changeable": 0,
 "quickSearch": 1,
 "filterable": 1,
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/d972360452f7c9599f9d5a2f4fa6471f;md5;d972360452f7c9599f9d5a2f4fa6471f"
+"jar": "./lib/d972360452f7c9599f9d5a2f4fa6471f.jar;md5;d972360452f7c9599f9d5a2f4fa6471f"
 },
 {
 "key": "AnimeCiYuanCheng",
@@ -675,7 +666,7 @@
 "changeable": 0,
 "quickSearch": 1,
 "filterable": 1,
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/d972360452f7c9599f9d5a2f4fa6471f;md5;d972360452f7c9599f9d5a2f4fa6471f"
+"jar": "./lib/d972360452f7c9599f9d5a2f4fa6471f.jar;md5;d972360452f7c9599f9d5a2f4fa6471f"
 },
 {
 "key": "MusicAiLiYuan",
@@ -690,7 +681,7 @@
 },
 "quickSearch": 1,
 "filterable": 1,
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/d972360452f7c9599f9d5a2f4fa6471f;md5;d972360452f7c9599f9d5a2f4fa6471f"
+"jar": "./lib/d972360452f7c9599f9d5a2f4fa6471f.jar;md5;d972360452f7c9599f9d5a2f4fa6471f"
 },
 {
 "key": "FakeAi115Share",
@@ -705,24 +696,24 @@
 },
 "quickSearch": 1,
 "filterable": 1,
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/d972360452f7c9599f9d5a2f4fa6471f;md5;d972360452f7c9599f9d5a2f4fa6471f"
+"jar": "./lib/d972360452f7c9599f9d5a2f4fa6471f.jar;md5;d972360452f7c9599f9d5a2f4fa6471f"
 },
 {
 "key": "腾爱优b站",
 "name": "腾爱优b站",
 "type": 3,
-"api": "https://pan.vron.cn/down.php/35c7a3aab09403c05ff7e008367baa85.js",
+"api": "./lib/35c7a3aab09403c05ff7e008367baa85.js",
 "searchable": 0,
 "quickSearch": 1,
 "filterable": 1,
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/94d9d0b7f9bb46cd"
+"jar": "./lib/94d9d0b7f9bb46cd.jar"
 },
 {
 "key": "qiyi_aes",
 "name": "奇异影视AES 「哈基米」",
 "type": 3,
 "api": "csp_QiYiAES",
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/2d51d10f3e794c1c",
+"jar": "./lib/2d51d10f3e794c1c.jar",
 "ext": "P00001=110NsBkcJHd79eDVeZTPfQLxJtFw2m1DIuqwpUZtBm1xx37iPm25OISwm1XjdZLZODbnsm261; P00002=%7B%22uid%22%3A%225892696711435840%22%2C%22pru%22%3A5892696711435840%2C%22user_name%22%3A%22190****3661%22%2C%22nickname%22%3A%22%5Cu4e0d%5Cu77e5%5Cu8be5%5Cu5982%5Cu4f55%5Cu2b50%22%2C%22pnickname%22%3A%22%5Cu4e0d%5Cu77e5%5Cu8be5%5Cu5982%5Cu4f55%5Cu2b50%22%2C%22type%22%3A11%2C%22email%22%3Anull%7D; P00003=5892696711435840; P00007=110NsBkcJHd79eDVeZTPfQLxJtFw2m1DIuqwpUZtBm1xx37iPm25OISwm1XjdZLZODbnsm261; P00PRU=5892696711435840; __dfp=a09caf470bcb974858b719ccd3fa1150593a7a38387c8d1481ad923c39fa40a41d@1798609737826@1797313738826",
 "searchable": 1,
 "quickSearch": 1,
@@ -732,133 +723,133 @@
 "key": "藤1藤",
 "name": "天神别腾讯",
 "type": 3,
-"api": "https://gh-proxy.com/https://raw.githubusercontent.com/IY-CPU/IY/main/lib/drpy2.min.js",
+"api": "./lib/drpy2.min.js",
 "ext": "https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/藤藤.png",
 "searchable": 0,
 "quickSearch": 1,
 "filterable": 1,
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/94d9d0b7f9bb46cd"
+"jar": "./lib/94d9d0b7f9bb46cd.jar"
 },
 {
 "key": "茫1茫",
 "name": "天神别芒果",
 "type": 3,
-"api": "https://gh-proxy.com/https://raw.githubusercontent.com/IY-CPU/IY/main/lib/drpy2.min.js",
+"api": "./lib/drpy2.min.js",
 "ext": "https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/茫茫.png",
 "searchable": 0,
 "quickSearch": 1,
 "filterable": 1,
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/94d9d0b7f9bb46cd"
+"jar": "./lib/94d9d0b7f9bb46cd.jar"
 },
 {
 "key": "腾讯备",
 "name": "🦐腾讯",
 "type": 3,
-"api": "https://gh-proxy.com/https://raw.githubusercontent.com/IY-CPU/IY/main/lib/drpy2.min.js",
-"ext": "https://fastlink.cokey.xyz/f/1MOEc5/%E8%85%BE%E8%85%BE.js",
+"api": "./lib/drpy2.min.js",
+"ext": "./lib/腾腾.js",
 "searchable": 0,
 "quickSearch": 1,
 "filterable": 1,
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/94d9d0b7f9bb46cd"
+"jar": "./lib/94d9d0b7f9bb46cd.jar"
 },
 {
 "key": "芒果备",
 "name": "🦐芒果",
 "type": 3,
-"api": "https://gh-proxy.com/https://raw.githubusercontent.com/IY-CPU/IY/main/lib/drpy2.min.js",
-"ext": "https://fastlink.cokey.xyz/f/pm88tj/%E8%8A%92%E6%9E%9C.js",
+"api": "./lib/drpy2.min.js",
+"ext": "./lib/芒果.js",
 "searchable": 0,
 "quickSearch": 1,
 "filterable": 1,
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/94d9d0b7f9bb46cd"
+"jar": "./lib/94d9d0b7f9bb46cd.jar"
 },
 {
 "key": "爱奇幕",
 "name": "🦐奇异",
 "type": 3,
-"api": "https://gh-proxy.com/https://raw.githubusercontent.com/IY-CPU/IY/main/lib/drpy2.min.js",
-"ext": "https://fastlink.cokey.xyz/f/MAmbcW/%E5%A5%87%E5%BC%82.js",
+"api": "./lib/drpy2.min.js",
+"ext": "./lib/奇异.js",
 "searchable": 0,
 "quickSearch": 1,
 "filterable": 1,
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/94d9d0b7f9bb46cd"
+"jar": "./lib/94d9d0b7f9bb46cd.jar"
 },
 {
 "key": "优幕",
 "name": "🦐优酷",
 "type": 3,
-"api": "https://gh-proxy.com/https://raw.githubusercontent.com/IY-CPU/IY/main/lib/drpy2.min.js",
-"ext": "https://fastlink.cokey.xyz/f/9Y0jHb/%E4%BC%98%E9%85%B7.js",
+"api": "./lib/drpy2.min.js",
+"ext": "./lib/优酷.js",
 "searchable": 0,
 "quickSearch": 1,
 "filterable": 1,
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/94d9d0b7f9bb46cd"
+"jar": "./lib/94d9d0b7f9bb46cd.jar"
 },
 {
 "key": "华数",
 "name": "🦐华数",
 "type": 3,
-"api": "https://pan.vron.cn/down.php/10b39f7bc2521aea8a4a091a0d86e2da.py",
+"api": "./lib/10b39f7bc2521aea8a4a091a0d86e2da.py",
 "changeable": 1,
 "searchable": 0,
 "quickSearch": 1,
 "filterable": 1,
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/94d9d0b7f9bb46cd"
+"jar": "./lib/94d9d0b7f9bb46cd.jar"
 },
 {
 "key": "路漫漫",
 "name": "路漫漫",
 "type": 3,
-"api": "https://gh-proxy.com/https://raw.githubusercontent.com/IY-CPU/IY/main/lib/drpy2.min.js",
+"api": "./lib/drpy2.min.js",
 "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/IY-CPU/IY/main/lib/路漫漫.png",
 "searchable": 0,
 "quickSearch": 1,
 "filterable": 1,
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/94d9d0b7f9bb46cd"
+"jar": "./lib/94d9d0b7f9bb46cd.jar"
 },
 {
 "key": "去看吧",
 "name": "🌾去看动漫 [⚠]",
 "type": 3,
-"api": "https://www.yingm.cc/dm/js/drpy.min.js",
-"ext": "https://www.yingm.cc/dm/js/%E5%8E%BB%E7%9C%8B%E5%90%A7.js",
+"api": "./lib/drpy.min.js",
+"ext": "./lib/去看吧.js",
 "searchable": 0,
 "quickSearch": 1,
 "filterable": 1,
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/94d9d0b7f9bb46cd"
+"jar": "./lib/94d9d0b7f9bb46cd.jar"
 },
 {
 "key": "爱奇艺幕",
 "name": "爱奇艺｜X [⚠]",
 "type": 3,
-"api": "http://nn.4688888.xyz/js/drpy2.min.js",
-"ext": "http://nn.4688888.xyz/js/爱奇艺.js",
+"api": "./lib/drpy2.min_2.js",
+"ext": "./lib/爱奇艺.js",
 "searchable": 0,
 "quickSearch": 1,
 "filterable": 1,
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/94d9d0b7f9bb46cd"
+"jar": "./lib/94d9d0b7f9bb46cd.jar"
 },
 {
 "key": "腾讯幕",
 "name": "企鹅｜X [⚠]",
 "type": 3,
-"api": "http://nn.4688888.xyz/js/drpy2.min.js",
-"ext": "http://nn.4688888.xyz/js/腾讯视频.js",
+"api": "./lib/drpy2.min_2.js",
+"ext": "./lib/腾讯视频.js",
 "searchable": 0,
 "quickSearch": 1,
 "filterable": 1,
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/94d9d0b7f9bb46cd"
+"jar": "./lib/94d9d0b7f9bb46cd.jar"
 },
 {
 "key": "芒果幕",
 "name": "芒果｜X [⚠]",
 "type": 3,
-"api": "http://nn.4688888.xyz/js/drpy2.min.js",
-"ext": "http://nn.4688888.xyz/js/芒果视频.js",
+"api": "./lib/drpy2.min_2.js",
+"ext": "./lib/芒果视频.js",
 "searchable": 0,
 "quickSearch": 1,
 "filterable": 1,
-"jar": "http://api.mmvideo.dpdns.org:5678/jar/94d9d0b7f9bb46cd"
+"jar": "./lib/94d9d0b7f9bb46cd.jar"
 },
 {
 "key": "少儿教育",
@@ -873,9 +864,9 @@
 "quickSearch": 0,
 "changeable": 0,
 "ext": {
-"json": "https://nos.netease.com/ysf/89370c8ddf36b5e1beb4d71adb921bda.txt"
+"json": "./lib/89370c8ddf36b5e1beb4d71adb921bda.txt"
 },
-"jar": "https://xiuxiu-pro-new.meitudata.com/posters/dd67600ce22f3791f5147870f097396f.jpg;md5;260ed9feb9da3e76147be7ee9e017005"
+"jar": "./lib/dd67600ce22f3791f5147870f097396f.jar;md5;260ed9feb9da3e76147be7ee9e017005"
 },
 {
 "key": "小学课堂",
@@ -890,9 +881,9 @@
 "quickSearch": 0,
 "changeable": 0,
 "ext": {
-"json": "https://nos.netease.com/ysf/d7a21cf34ede56f5c686ecfba5fc7e3f.txt"
+"json": "./lib/d7a21cf34ede56f5c686ecfba5fc7e3f.txt"
 },
-"jar": "https://xiuxiu-pro-new.meitudata.com/posters/dd67600ce22f3791f5147870f097396f.jpg;md5;260ed9feb9da3e76147be7ee9e017005"
+"jar": "./lib/dd67600ce22f3791f5147870f097396f.jar;md5;260ed9feb9da3e76147be7ee9e017005"
 },
 {
 "key": "初中课堂",
@@ -907,9 +898,9 @@
 "quickSearch": 0,
 "changeable": 0,
 "ext": {
-"json": "https://nos.netease.com/ysf/8f55d520f8d70056695740ef151744a7.txt"
+"json": "./lib/8f55d520f8d70056695740ef151744a7.txt"
 },
-"jar": "https://xiuxiu-pro-new.meitudata.com/posters/dd67600ce22f3791f5147870f097396f.jpg;md5;260ed9feb9da3e76147be7ee9e017005"
+"jar": "./lib/dd67600ce22f3791f5147870f097396f.jar;md5;260ed9feb9da3e76147be7ee9e017005"
 },
 {
 "key": "高中教育",
@@ -924,9 +915,9 @@
 "quickSearch": 0,
 "changeable": 0,
 "ext": {
-"json": "https://nos.netease.com/ysf/c66a4b5356141c49fd45ec51568017b4.txt"
+"json": "./lib/c66a4b5356141c49fd45ec51568017b4.txt"
 },
-"jar": "https://xiuxiu-pro-new.meitudata.com/posters/dd67600ce22f3791f5147870f097396f.jpg;md5;260ed9feb9da3e76147be7ee9e017005"
+"jar": "./lib/dd67600ce22f3791f5147870f097396f.jar;md5;260ed9feb9da3e76147be7ee9e017005"
 },
 {
 "key": "MDrive",
@@ -940,9 +931,9 @@
 "type": "oval"
 },
 "ext": {
-"Cloud-drive": "tvfan/Cloud-drive.txt"
+"Cloud-drive": "./tvfan/Cloud-drive.txt"
 },
-"jar": "https://xiuxiu-pro-new.meitudata.com/posters/5312ec01c85c9bf9c6c4f39260520c5d.jpg;md5;59126ce800be5972d1d4864b024aaabb"
+"jar": "./lib/5312ec01c85c9bf9c6c4f39260520c5d.jar;md5;59126ce800be5972d1d4864b024aaabb"
 },
 {
 "key": "alllive",
@@ -959,7 +950,7 @@
 "quickSearch": 0,
 "changeable": 0,
 "ext": "uqGL1fpJNAUN8ORQgIPD+b6l+CzC2t8=",
-"jar": "https://xiuxiu-pro-new.meitudata.com/posters/5312ec01c85c9bf9c6c4f39260520c5d.jpg;md5;59126ce800be5972d1d4864b024aaabb"
+"jar": "./lib/5312ec01c85c9bf9c6c4f39260520c5d.jar;md5;59126ce800be5972d1d4864b024aaabb"
 },
 {
 "key": "MTV1",
@@ -974,7 +965,7 @@
 "searchable": 0,
 "quickSearch": 0,
 "changeable": 0,
-"jar": "https://xiuxiu-pro-new.meitudata.com/posters/5312ec01c85c9bf9c6c4f39260520c5d.jpg;md5;59126ce800be5972d1d4864b024aaabb"
+"jar": "./lib/5312ec01c85c9bf9c6c4f39260520c5d.jar;md5;59126ce800be5972d1d4864b024aaabb"
 },
 {
 "key": "爱刷",
@@ -989,7 +980,7 @@
 "ratio": 1.597
 },
 "ext": {},
-"jar": "https://xiuxiu-pro-new.meitudata.com/posters/5312ec01c85c9bf9c6c4f39260520c5d.jpg;md5;59126ce800be5972d1d4864b024aaabb"
+"jar": "./lib/5312ec01c85c9bf9c6c4f39260520c5d.jar;md5;59126ce800be5972d1d4864b024aaabb"
 },
 {
 "key": "seed",
@@ -1001,7 +992,7 @@
 "quickSearch": 1,
 "changeable": 0,
 "indexs": 0,
-"jar": "https://xiuxiu-pro-new.meitudata.com/posters/5312ec01c85c9bf9c6c4f39260520c5d.jpg;md5;59126ce800be5972d1d4864b024aaabb"
+"jar": "./lib/5312ec01c85c9bf9c6c4f39260520c5d.jar;md5;59126ce800be5972d1d4864b024aaabb"
 },
 {
 "key": "花生",
@@ -1015,7 +1006,7 @@
 "searchable": 1,
 "quickSearch": 1,
 "changeable": 1,
-"jar": "https://xiuxiu-pro-new.meitudata.com/posters/5312ec01c85c9bf9c6c4f39260520c5d.jpg;md5;59126ce800be5972d1d4864b024aaabb"
+"jar": "./lib/5312ec01c85c9bf9c6c4f39260520c5d.jar;md5;59126ce800be5972d1d4864b024aaabb"
 },
 {
 "key": "糯米",
@@ -1026,7 +1017,7 @@
 "searchable": 1,
 "quickSearch": 1,
 "changeable": 1,
-"jar": "https://xiuxiu-pro-new.meitudata.com/posters/5312ec01c85c9bf9c6c4f39260520c5d.jpg;md5;59126ce800be5972d1d4864b024aaabb"
+"jar": "./lib/5312ec01c85c9bf9c6c4f39260520c5d.jar;md5;59126ce800be5972d1d4864b024aaabb"
 },
 {
 "key": "吃瓜",
@@ -1039,7 +1030,7 @@
 "style": {
 "type": "list"
 },
-"jar": "https://xiuxiu-pro-new.meitudata.com/posters/5312ec01c85c9bf9c6c4f39260520c5d.jpg;md5;59126ce800be5972d1d4864b024aaabb"
+"jar": "./lib/5312ec01c85c9bf9c6c4f39260520c5d.jar;md5;59126ce800be5972d1d4864b024aaabb"
 },
 {
 "key": "JPan",
@@ -1056,7 +1047,7 @@
 "style": {
 "type": "list"
 },
-"jar": "https://xiuxiu-pro-new.meitudata.com/posters/5312ec01c85c9bf9c6c4f39260520c5d.jpg;md5;59126ce800be5972d1d4864b024aaabb"
+"jar": "./lib/5312ec01c85c9bf9c6c4f39260520c5d.jar;md5;59126ce800be5972d1d4864b024aaabb"
 },
 {
 "key": "YpanSo",
@@ -1067,9 +1058,9 @@
 "quickSearch": 1,
 "changeable": 0,
 "ext": {
-"Cloud-drive": "tvfan/Cloud-drive.txt"
+"Cloud-drive": "./tvfan/Cloud-drive.txt"
 },
-"jar": "https://xiuxiu-pro-new.meitudata.com/posters/5312ec01c85c9bf9c6c4f39260520c5d.jpg;md5;59126ce800be5972d1d4864b024aaabb"
+"jar": "./lib/5312ec01c85c9bf9c6c4f39260520c5d.jar;md5;59126ce800be5972d1d4864b024aaabb"
 },
 {
 "key": "BpanSo",
@@ -1080,9 +1071,9 @@
 "quickSearch": 1,
 "changeable": 0,
 "ext": {
-"Cloud-drive": "tvfan/Cloud-drive.txt"
+"Cloud-drive": "./tvfan/Cloud-drive.txt"
 },
-"jar": "https://xiuxiu-pro-new.meitudata.com/posters/5312ec01c85c9bf9c6c4f39260520c5d.jpg;md5;59126ce800be5972d1d4864b024aaabb"
+"jar": "./lib/5312ec01c85c9bf9c6c4f39260520c5d.jar;md5;59126ce800be5972d1d4864b024aaabb"
 },
 {
 "key": "抠搜",
@@ -1093,9 +1084,9 @@
 "quickSearch": 1,
 "changeable": 0,
 "ext": {
-"Cloud-drive": "tvfan/Cloud-drive.txt"
+"Cloud-drive": "./tvfan/Cloud-drive.txt"
 },
-"jar": "https://xiuxiu-pro-new.meitudata.com/posters/5312ec01c85c9bf9c6c4f39260520c5d.jpg;md5;59126ce800be5972d1d4864b024aaabb"
+"jar": "./lib/5312ec01c85c9bf9c6c4f39260520c5d.jar;md5;59126ce800be5972d1d4864b024aaabb"
 },
 {
 "key": "UC",
@@ -1106,9 +1097,9 @@
 "quickSearch": 1,
 "changeable": 0,
 "ext": {
-"Cloud-drive": "tvfan/Cloud-drive.txt"
+"Cloud-drive": "./tvfan/Cloud-drive.txt"
 },
-"jar": "https://xiuxiu-pro-new.meitudata.com/posters/5312ec01c85c9bf9c6c4f39260520c5d.jpg;md5;59126ce800be5972d1d4864b024aaabb"
+"jar": "./lib/5312ec01c85c9bf9c6c4f39260520c5d.jar;md5;59126ce800be5972d1d4864b024aaabb"
 }
 ]
 }
